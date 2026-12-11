@@ -1,0 +1,46 @@
+# Classification of CI checks on rule pull requests (chapter 5, docs/ci-checks.md).
+# A check is "<workflow or app>/<check name>". The first matching rule wins: repository overrides first,
+# then the global patterns in order. Regexes are case-insensitive Python patterns.
+# Categories:
+#   rule_test   rules executed against sample events, test cases or a corpus (true/false positives)
+#   validation  static checks of rule files: syntax, schema, parse or compile, lint, duplicate IDs,
+#               mapping format, version bumps of changed rules
+#   security    scanning of code, dependencies, secrets and workflows (not of rules)
+#   build       packaging, documentation and site builds, deploys, tests of the repository's own code
+#   process     CLA/DCO, labels, comments, backports, merge bots
+#   other       nothing matched (listed in ci_check_names for review)
+overrides:
+  azure-sentinel:
+    - {pattern: 'asim|arm-ttk', category: build, reason: "tests of ASIM parsers and ARM templates of solutions, not of analytic rules"}
+    - {pattern: 'workbook|logo|playbook|data connector|solution validations|broken link|sample data|parameter fields|hyperlink', category: build, reason: "validations of other content types (workbooks, playbooks, connectors, solutions, docs), not of analytic rules"}
+  wazuh-ruleset:
+    - {pattern: 'unit tests|clangformat|code linter', category: build, reason: "tests and linting of the Wazuh C code base"}
+  kevoreilly-capev2:
+    - {pattern: 'python (package|tests).*/(test|format)', category: build, reason: "tests and formatting of the CAPE sandbox's Python code, not of rules"}
+    - {pattern: 'yara-ci/rules analysis', category: validation, reason: "VirusTotal YARA-CI compiles the rules"}
+  rabbitstack-fibratus:
+    - {pattern: '^pr/(build|test|lint)', category: build, reason: "build and Go tests of the Fibratus engine"}
+  elastic-detection-rules:
+    - {pattern: '^code checks/', category: build, reason: "lint and type checks of the repository's Python tooling"}
+    - {pattern: '^unit tests/', category: validation, reason: "pytest suite that loads and validates every rule (schema, query parsing, metadata); no event data"}
+    - {pattern: '^react tests', category: rule_test, reason: "dispatches rule tests against emulated activity"}
+  panther-analysis:
+    - {pattern: '^test/test$', category: rule_test, reason: "panther_analysis_tool test runs each rule's unit tests against its sample events"}
+    - {pattern: '^test/test generate', category: build, reason: "tests of repository scripts"}
+  splunk-security-content:
+    - {pattern: '^(unit|integration)/', category: rule_test, reason: "runs detections against attack data"}
+    - {pattern: '^appinspect/', category: build, reason: "Splunk app packaging check"}
+  sublime-security-rules:
+    - {pattern: 'rule tests and id updated', category: rule_test, reason: "runs each rule's test messages"}
+    - {pattern: 'mql mimic tests', category: rule_test, reason: "runs rules against sample messages (mimic)"}
+  agent-threat-rules:
+    - {pattern: '^ci/ci$', category: build, reason: "build and tests of the ATR engine and tooling"}
+    - {pattern: 'fp.?(gate|clean)|corpus visibility|rule status gate|response action', category: rule_test, reason: "rules measured against the project's sample corpus"}
+global:
+  - {pattern: 'goodlog|baseline|regression|true.?positive|false.?(positive|negative)|unit.?test|mimic|detection test', category: rule_test}
+  - {pattern: 'yamllint github actions|workflow lint|workflows must', category: build}
+  - {pattern: 'indicator safety', category: validation}
+  - {pattern: 'codeql|socket security|endor|bandit|actions scan|secret|semgrep|zizmor|redos|dependabot|advanced security|security scan|no-private-leak|bugbot|claude pr review', category: security}
+  - {pattern: 'validat|syntax|schema|parse|lint|duplicate|id check|ids must|sigma-check|logsource|legacy|mitre|check version|check-version|version.*updated|quality|re2|latency|case|deprecated|removed rules|check packs|invisible char|non-ascii|kql|es\|ql|content lint', category: validation}
+  - {pattern: 'cla|dco|label|comment|backport|greet|tide|kodiak|guidelines|triage|caught.?up|branch.?(version|status)|slash command|auto-assign|gitstream|neo by|delete merged|release line|draft release|changelog|reconcile|copybara|auto-tag', category: process}
+  - {pattern: 'build|docs|deploy|preview|website|site|package|readthedocs|rtr|binaries|vd scanner|shellcheck|bash on|logo|workbook|playbook|data connector|solution|arm-ttk|hyperlink|link|upload|index|ga|generate|values|registry|style|test', category: build}

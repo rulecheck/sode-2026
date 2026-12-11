@@ -1,0 +1,177 @@
+snapshot,repo,failing_files,date_format_only,other_violation_files,other_violations,note
+2026-01-01T000000Z,azure-sentinel,217,0,217,,
+2026-01-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-01-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-01-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-01-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-01-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-01-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-01-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-01-01T000000Z,magicsword-lolrmm,46,45,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-01-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-01-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-01-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-01-01T000000Z,splunk-security-content,17,0,17,,
+2026-01-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-02-01T000000Z,azure-sentinel,217,0,217,,
+2026-02-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-02-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-02-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-02-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-02-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-02-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-02-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-02-01T000000Z,magicsword-lolrmm,46,45,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-02-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-02-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-02-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-02-01T000000Z,splunk-security-content,13,0,13,,
+2026-02-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-03-01T000000Z,azure-sentinel,219,0,219,,
+2026-03-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-03-01T000000Z,dalonso-security-repo,4,0,4,,
+2026-03-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-03-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-03-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-03-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-03-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-03-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-03-01T000000Z,magicsword-lolrmm,46,45,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-03-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-03-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-03-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-03-01T000000Z,splunk-security-content,13,0,13,,
+2026-03-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-04-01T000000Z,azure-sentinel,221,0,221,,
+2026-04-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-04-01T000000Z,dalonso-security-repo,48,0,48,,
+2026-04-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-04-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-04-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-04-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-04-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-04-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-04-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-04-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-04-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-04-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-04-01T000000Z,splunk-security-content,13,0,13,,
+2026-04-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-05-01T000000Z,azure-sentinel,221,0,221,,
+2026-05-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-05-01T000000Z,dalonso-security-repo,86,0,86,,
+2026-05-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-05-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-05-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-05-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-05-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-05-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-05-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-05-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-05-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-05-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-05-01T000000Z,splunk-security-content,13,0,13,,
+2026-05-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-06-01T000000Z,azure-sentinel,221,0,221,,
+2026-06-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-06-01T000000Z,dalonso-security-repo,167,0,167,,
+2026-06-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-06-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-06-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-06-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-06-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-06-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-06-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-06-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-06-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-06-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-06-01T000000Z,splunk-security-content,13,0,13,,
+2026-06-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-07-01T000000Z,azure-sentinel,219,0,219,,
+2026-07-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-07-01T000000Z,dalonso-security-repo,241,0,241,,
+2026-07-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-07-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-07-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-07-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-07-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-07-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-07-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-07-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-07-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-07-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-07-01T000000Z,splunk-security-content,13,0,13,,
+2026-07-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-08-01T000000Z,azure-sentinel,219,0,219,,
+2026-08-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-08-01T000000Z,dalonso-security-repo,243,0,243,,
+2026-08-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-08-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-08-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-08-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-08-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-08-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-08-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-08-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-08-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-08-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-08-01T000000Z,splunk-security-content,13,0,13,,
+2026-08-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-09-01T000000Z,azure-sentinel,219,0,219,,
+2026-09-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-09-01T000000Z,dalonso-security-repo,243,0,243,,
+2026-09-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-09-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-09-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-09-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-09-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-09-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-09-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-09-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-09-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-09-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-09-01T000000Z,splunk-security-content,15,0,15,,
+2026-09-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-10-01T000000Z,azure-sentinel,218,0,218,,
+2026-10-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-10-01T000000Z,dalonso-security-repo,276,0,276,,
+2026-10-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-10-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-10-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-10-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-10-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-10-01T000000Z,magicsword-loldrivers,6,6,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-10-01T000000Z,magicsword-lolrmm,44,43,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-10-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-10-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-10-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-10-01T000000Z,splunk-security-content,17,0,17,,
+2026-10-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-11-01T000000Z,azure-sentinel,205,0,205,,
+2026-11-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-11-01T000000Z,dalonso-security-repo,295,0,295,,
+2026-11-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-11-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-11-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-11-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-11-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-11-01T000000Z,magicsword-lolrmm,33,32,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-11-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-11-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-11-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-11-01T000000Z,splunk-security-content,26,0,26,,
+2026-11-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-12-01T000000Z,azure-sentinel,184,0,184,,
+2026-12-01T000000Z,cloud-architekt-azuresentinel,13,0,13,,
+2026-12-01T000000Z,dalonso-security-repo,315,0,315,,
+2026-12-01T000000Z,delivr-to-detections,1,1,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-12-01T000000Z,elastic-detection-rules,1,0,1,,
+2026-12-01T000000Z,eset-malware-ioc,19,19,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-12-01T000000Z,hayabusa-rules,2,0,2,ID:uuid 2,
+2026-12-01T000000Z,joesecurity-sigma-rules,111,0,111,ID:uuid 111,
+2026-12-01T000000Z,magicsword-lolrmm,33,32,1,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-12-01T000000Z,mdecrevoisier-sigma,1,0,1,Status:oneof 1,
+2026-12-01T000000Z,opensearch-security-analytics,2319,2319,0,,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."
+2026-12-01T000000Z,phish-report-iok,1,0,1,Level:oneof 1,
+2026-12-01T000000Z,splunk-security-content,28,0,28,,
+2026-12-01T000000Z,tsale-sigma-rules,50,36,14,Status:oneof 11; Level:oneof 3,"R0001 failures on the pre-2023 Sigma YYYY/MM/DD date convention only: an oversight against the current spec, not a broken rule. Figures that exclude them must say so (adjusted_failed, adjusted_share in quality_status_date_format)."

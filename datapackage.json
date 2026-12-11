@@ -1,0 +1,682 @@
+{
+  "profile": "data-package",
+  "name": "rulecheck-sode-2026",
+  "title": "RuleCheck State of Detection Engineering 2026 Dataset",
+  "version": "1.0.0",
+  "license": "CC BY 4.0",
+  "created": "2026-12-11T07:19:13Z",
+  "resources": [
+    {
+      "name": "numbers",
+      "path": "numbers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Verified numeric ledger backing every tokenized figure in the report, with exact SQL queries."
+    },
+    {
+      "name": "repositories",
+      "path": "repositories.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Tracked repository inventory with pinned commits, primary DSLs, rule counts, and 2026 activity flags."
+    },
+    {
+      "name": "activity_monthly",
+      "path": "tables/activity_monthly.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Monthly rule events, distinct rules, and commits per repository, change class, and commit scale."
+    },
+    {
+      "name": "activity_summary",
+      "path": "tables/activity_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Whole-window rule events, distinct rules, and commits per repository, change class, and commit scale."
+    },
+    {
+      "name": "attack_adoption",
+      "path": "tables/attack_adoption.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Adoption timing of newly introduced ATT&CK v19 and v20 Enterprise techniques per repository."
+    },
+    {
+      "name": "attack_adoption_by_platform",
+      "path": "tables/attack_adoption_by_platform.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "ATT&CK technique adoption stratified by ATT&CK platform."
+    },
+    {
+      "name": "attack_adoption_summary",
+      "path": "tables/attack_adoption_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Summary of ATT&CK technique adoption counts and horizons per repository and release."
+    },
+    {
+      "name": "attack_cleanup",
+      "path": "tables/attack_cleanup.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Outdated ATT&CK technique and tactic references remaining per snapshot after each release."
+    },
+    {
+      "name": "attack_cleanup_summary",
+      "path": "tables/attack_cleanup_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Legacy ATT&CK cleanup rates and half-life metrics per repository and release."
+    },
+    {
+      "name": "attack_reference_status",
+      "path": "tables/attack_reference_status.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "ATT&CK technique reference validity per snapshot against the contemporary ATT&CK release."
+    },
+    {
+      "name": "attack_release_delta",
+      "path": "tables/attack_release_delta.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Techniques added, deprecated, revoked, or renamed in each ATT&CK release."
+    },
+    {
+      "name": "attack_tactics",
+      "path": "tables/attack_tactics.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Live rules per ATT&CK tactic under a fixed taxonomy across snapshots."
+    },
+    {
+      "name": "baseline_2026_start",
+      "path": "tables/baseline_2026_start.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Start-of-period and end-of-period live rules, substantive content events, and active_in_2026 flag for all 61 tracked detection and hunting repositories."
+    },
+    {
+      "name": "bulk_label_agreement",
+      "path": "tables/bulk_label_agreement.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Model vs. human-reviewed agreement rates across bulk-commit review cohorts."
+    },
+    {
+      "name": "bulk_label_summary",
+      "path": "tables/bulk_label_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Bulk-commit volume summarized by repository, category, mechanical flag, and detection-altering flag."
+    },
+    {
+      "name": "bulk_labels",
+      "path": "tables/bulk_labels.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Purpose and mechanical-vs-deliberate classification for bulk rule commits (sanitized; no commit subjects or rationales)."
+    },
+    {
+      "name": "change_reasons",
+      "path": "tables/change_reasons.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Why main-line rule commits changed live rules: deterministic shape, bulk label, LLM, or human override (sanitized)."
+    },
+    {
+      "name": "ci_check_names",
+      "path": "tables/ci_check_names.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Distinct CI checks by repository, category, PR execution count, and failure count."
+    },
+    {
+      "name": "ci_workflows",
+      "path": "tables/ci_workflows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "GitHub Actions workflow file counts per repository."
+    },
+    {
+      "name": "citation_categories",
+      "path": "tables/citation_categories.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "External citation counts and distinct citing rules by URL category and repository."
+    },
+    {
+      "name": "citation_edges",
+      "path": "tables/citation_edges.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Cross-repository citation edges from live rules to other detection repositories."
+    },
+    {
+      "name": "citation_hosts",
+      "path": "tables/citation_hosts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "External citation counts and distinct citing rules by host and repository."
+    },
+    {
+      "name": "citation_rules",
+      "path": "tables/citation_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Live rules citing external URLs and structured reference fields per repository."
+    },
+    {
+      "name": "citation_urls",
+      "path": "tables/citation_urls.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Distinct cited URLs per live rule at window end with introduction timestamps."
+    },
+    {
+      "name": "contributors",
+      "path": "tables/contributors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Human contributor counts, commit concentration, and automated bot commits per repository."
+    },
+    {
+      "name": "corpus_duplication_by_repo",
+      "path": "tables/corpus_duplication_by_repo.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Intra-repository formal semantic equivalence, subsumption, and unsatisfiability per vendor and repository."
+    },
+    {
+      "name": "corpus_duplication_cross_repo",
+      "path": "tables/corpus_duplication_cross_repo.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Cross-repository pooled semantic equivalence and subsumption edges within each supported vendor ecosystem."
+    },
+    {
+      "name": "cve_first_association",
+      "path": "tables/cve_first_association.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "First in-window rule association per (repo, CVE) with disclosure clocks, CISA KEV dates, and lags."
+    },
+    {
+      "name": "cve_inventory",
+      "path": "tables/cve_inventory.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Live rules declaring CVE identifiers per repository and snapshot."
+    },
+    {
+      "name": "cve_lag_summary",
+      "path": "tables/cve_lag_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Disclosure, publication, and CISA KEV lag distributions per repository and disclosure cohort."
+    },
+    {
+      "name": "dsl_dormancy",
+      "path": "tables/dsl_dormancy.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Repository activity vs. dormancy rates in 2026 grouped by primary rule language."
+    },
+    {
+      "name": "indicator_feed_rules",
+      "path": "tables/indicator_feed_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Rules behaving as recurring indicator feeds."
+    },
+    {
+      "name": "indicator_updates",
+      "path": "tables/indicator_updates.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Indicator-only logic modifications per rule and commit."
+    },
+    {
+      "name": "integration_latency",
+      "path": "tables/integration_latency.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Author-to-commit integration latency per repository."
+    },
+    {
+      "name": "inventory_by_purpose",
+      "path": "tables/inventory_by_purpose.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Rules per repository, snapshot, and purpose; live marks the operational tiers counted."
+    },
+    {
+      "name": "inventory_languages",
+      "path": "tables/inventory_languages.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Live rules and rule files per repository and rule language at window end."
+    },
+    {
+      "name": "kql_blocks",
+      "path": "tables/kql_blocks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Code blocks inside Markdown KQL collections by language, basis, and syntax classifier reason."
+    },
+    {
+      "name": "kql_rules",
+      "path": "tables/kql_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Markdown KQL collections: query identification basis (author-tagged vs. syntax-detected)."
+    },
+    {
+      "name": "kql_tables",
+      "path": "tables/kql_tables.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Primary and secondary KQL tables (join, lookup, union) referenced in distinct live rules."
+    },
+    {
+      "name": "language_flows",
+      "path": "tables/language_flows.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Change in live rules per repository and language over the window (added, language-changed, removed, revived)."
+    },
+    {
+      "name": "language_trend",
+      "path": "tables/language_trend.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Live rules per monthly snapshot, repository, and rule language."
+    },
+    {
+      "name": "license_catalogue",
+      "path": "tables/license_catalogue.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Reviewed license catalogue detailing commercial, redistribution, share-alike, and hosted-service terms."
+    },
+    {
+      "name": "license_evidence",
+      "path": "tables/license_evidence.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Detected license files, README declarations, and rule-level license evidence per snapshot."
+    },
+    {
+      "name": "license_notices",
+      "path": "tables/license_notices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Rules named in NOTICE files carrying bundled third-party terms."
+    },
+    {
+      "name": "license_repos",
+      "path": "tables/license_repos.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Repository-level license summary and mixed-license flags per snapshot."
+    },
+    {
+      "name": "license_rules",
+      "path": "tables/license_rules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Effective license and resolution provenance (rule-field, rule-header, file, readme, none) per repository and snapshot."
+    },
+    {
+      "name": "logic_change_sensitivity",
+      "path": "tables/logic_change_sensitivity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Whitespace-only and Elastic scheduling-only sensitivity bounds on live logic modifications."
+    },
+    {
+      "name": "logic_cosmetic_vs_semantic",
+      "path": "tables/logic_cosmetic_vs_semantic.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Modified live query events split into semantic logic changes vs. cosmetic-only edits (whitespace, comments, list order)."
+    },
+    {
+      "name": "macro_activity",
+      "path": "tables/macro_activity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Shared macro, variable, and list definitions at start/end and 2026 change events (reported separately from live rules)."
+    },
+    {
+      "name": "opensearch_sigma_mirroring",
+      "path": "tables/opensearch_sigma_mirroring.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Upstream SigmaHQ overlap across Sigma-ecosystem repositories via native UUID, related[].id lineage, and semantic logic hash."
+    },
+    {
+      "name": "parse_errors",
+      "path": "tables/parse_errors.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "In-scope files yielding no rule at window end, classified by parse error type."
+    },
+    {
+      "name": "pr_checks",
+      "path": "tables/pr_checks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "CI check execution and 90-day check-run expiration flags per rule-touching pull request."
+    },
+    {
+      "name": "pr_list",
+      "path": "tables/pr_list.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per rule-touching pull request: author group, state, merge/review timestamps (no author identity or PR text)."
+    },
+    {
+      "name": "pr_summary",
+      "path": "tables/pr_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Rule-touching pull request volume, survival outcomes at 30/90/180 days, and review latency by author group."
+    },
+    {
+      "name": "quality_attack_version_sensitivity",
+      "path": "tables/quality_attack_version_sensitivity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "ATT&CK check failures (R0300, R0301, R0302) at window end across ATT&CK v18.1, v19.2, and v20.1 on matched active repositories."
+    },
+    {
+      "name": "quality_by_cohort",
+      "path": "tables/quality_by_cohort.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Window-end static check status comparing newly added 2026 files against older files."
+    },
+    {
+      "name": "quality_by_rule_type",
+      "path": "tables/quality_by_rule_type.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Static check outcomes stratified by operational rule tier and vendor adapter (active 2026 repositories)."
+    },
+    {
+      "name": "quality_checks",
+      "path": "tables/quality_checks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prevalence of each failing static check per repository and monthly snapshot."
+    },
+    {
+      "name": "quality_conventions",
+      "path": "tables/quality_conventions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Optional house-style metadata checks set aside as repository conventions (>=80% omission rate; never syntax, schema, or satisfiability)."
+    },
+    {
+      "name": "quality_failed_files",
+      "path": "tables/quality_failed_files.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per failing live scored unit: failing checks, low graded checks, mean score, and counterfactual pass flags."
+    },
+    {
+      "name": "quality_q0200_fields",
+      "path": "tables/quality_q0200_fields.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Undeclared field references (Q0200) split into ECS vs. non-ECS fields."
+    },
+    {
+      "name": "quality_r0001_violations",
+      "path": "tables/quality_r0001_violations.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Schema validation failures (R0001) grouped by field and violation tag."
+    },
+    {
+      "name": "quality_sentinel_segments",
+      "path": "tables/quality_sentinel_segments.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Azure-Sentinel scored files by support tier (Microsoft, partner, community)."
+    },
+    {
+      "name": "quality_status",
+      "path": "tables/quality_status.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Convention-adjusted static check status per repository and monthly snapshot."
+    },
+    {
+      "name": "quality_status_date_format",
+      "path": "tables/quality_status_date_format.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Failure share with and without pre-2023 Sigma YYYY/MM/DD date-format violations."
+    },
+    {
+      "name": "quality_status_raw",
+      "path": "tables/quality_status_raw.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Unadjusted static check status per repository and monthly snapshot."
+    },
+    {
+      "name": "reconciliation",
+      "path": "tables/reconciliation.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Integrity check: rules at window start + added - removed = rules at window end (diff = 0)."
+    },
+    {
+      "name": "release_list",
+      "path": "tables/release_list.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Published GitHub Releases during the observation window."
+    },
+    {
+      "name": "repo_activity",
+      "path": "tables/repo_activity.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per repository: live rules at start/end, total and substantive detection-content events, distinct rules changed, and last event."
+    },
+    {
+      "name": "repo_cohorts",
+      "path": "tables/repo_cohorts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Every tracked repository: content cohort, maintainer model, and organisation."
+    },
+    {
+      "name": "rule_age",
+      "path": "tables/rule_age.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Live rule age distributions (median, IQR, >1y, >3y, >5y) per repository."
+    },
+    {
+      "name": "rule_age_list",
+      "path": "tables/rule_age_list.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per live rule age in days and dating basis (event, blame_header, file)."
+    },
+    {
+      "name": "rule_change_reasons",
+      "path": "tables/rule_change_reasons.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per multi-commit live rule: counts of commits by driver (threat, environment, quality, curation, unclear)."
+    },
+    {
+      "name": "rule_churn",
+      "path": "tables/rule_churn.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Distribution of per-rule modification frequency over the window."
+    },
+    {
+      "name": "rule_created_check",
+      "path": "tables/rule_created_check.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Comparison of rule-declared creation dates against Git first-appearance dates."
+    },
+    {
+      "name": "rule_inputs",
+      "path": "tables/rule_inputs.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Declared telemetry inputs (tables, logsources, integrations, connectors) and platform families per live rule."
+    },
+    {
+      "name": "rule_lifecycle_transitions",
+      "path": "tables/rule_lifecycle_transitions.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Experimental rule additions, maturity graduations, explicit deprecations, and direct deletions in 2026."
+    },
+    {
+      "name": "rule_lifetime",
+      "path": "tables/rule_lifetime.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Lifetime distributions of removed and retired rules per repository."
+    },
+    {
+      "name": "rule_lifetime_list",
+      "path": "tables/rule_lifetime_list.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per removed or retired rule lifetime in days."
+    },
+    {
+      "name": "rule_observables",
+      "path": "tables/rule_observables.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Distinct observable class counts, readable flag, and matching basis per live rule at window end."
+    },
+    {
+      "name": "rule_type_summary",
+      "path": "tables/rule_type_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Active-corpus live rules stratified by operational tier (alerting stable, alerting experimental, alerting unspecified, hunting, building block)."
+    },
+    {
+      "name": "rules_by_change_class",
+      "path": "tables/rules_by_change_class.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Distinct live rules receiving each change class over the window (all commits and excluding bulk commits)."
+    },
+    {
+      "name": "rules_by_change_class_labelled",
+      "path": "tables/rules_by_change_class_labelled.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Distinct live rules per change class excluding mechanical bulk sweeps."
+    },
+    {
+      "name": "stale_ioc_hygiene",
+      "path": "tables/stale_ioc_hygiene.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Active-corpus live rules relying solely on atomic indicators (>1 year and >2 years old) with zero 2026 semantic logic updates."
+    },
+    {
+      "name": "update_burden_commits",
+      "path": "tables/update_burden_commits.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Per-commit live rule touch counts and consumer action breakdown."
+    },
+    {
+      "name": "update_burden_largest",
+      "path": "tables/update_burden_largest.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Largest single commits by live rules touched per repository."
+    },
+    {
+      "name": "update_burden_summary",
+      "path": "tables/update_burden_summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Summary of delivery size and consumer action burden per repository."
+    },
+    {
+      "name": "update_burden_weekly",
+      "path": "tables/update_burden_weekly.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Weekly union of live rules touched per repository."
+    },
+    {
+      "name": "why_label_agreement",
+      "path": "tables/why_label_agreement.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Model vs. human-reviewed agreement rates across change-reason review cohorts."
+    },
+    {
+      "name": "yara_checks",
+      "path": "tables/yara_checks.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Prevalence of static check failures across active-corpus YARA detection rules."
+    },
+    {
+      "name": "yara_overview",
+      "path": "tables/yara_overview.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Static check outcomes across all 14 YARA repositories, flagged by active_in_2026."
+    },
+    {
+      "name": "manifest_ci-checks",
+      "path": "manifests/ci-checks.yaml",
+      "format": "yaml",
+      "mediatype": "application/yaml",
+      "description": "Classification rules mapping GitHub CI check names to validation, rule_test, security, and other categories."
+    },
+    {
+      "name": "manifest_cve-disclosure-overrides",
+      "path": "manifests/cve-disclosure-overrides.yaml",
+      "format": "yaml",
+      "mediatype": "application/yaml",
+      "description": "Audited primary-source CVE disclosure dates overriding delayed aggregator records."
+    },
+    {
+      "name": "manifest_input-families",
+      "path": "manifests/input-families.yaml",
+      "format": "yaml",
+      "mediatype": "application/yaml",
+      "description": "Platform family mappings for declared rule telemetry inputs (Windows, Linux, Cloud, Identity, Network, etc.)."
+    },
+    {
+      "name": "manifest_licenses",
+      "path": "manifests/licenses.yaml",
+      "format": "yaml",
+      "mediatype": "application/yaml",
+      "description": "Curated license catalogue defining family, permissions, and obligations for identified licenses."
+    },
+    {
+      "name": "manifest_self-domains",
+      "path": "manifests/self-domains.yaml",
+      "format": "yaml",
+      "mediatype": "application/yaml",
+      "description": "Organization domain mappings used to distinguish self-citations from external research citations."
+    }
+  ]
+}

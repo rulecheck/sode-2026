@@ -1,0 +1,15 @@
+repo,content,maintainer_model,active_in_2026,yara_files,yara_rules_scored,raw_passed,raw_failed,raw_error,adj_passed,adj_failed,adj_error,adj_pass_rate
+mikesxrs-open-source-yara,detection,individual,false,1946,32309,2,32249,58,2714,29537,58,0.084
+magicsword-loldrivers,detection,community,true,5,6637,0,6637,0,0,6637,0,0.0
+neo23x0-signature-base,detection,individual,true,751,5897,70,5827,0,2816,3081,0,0.4775
+elastic-protections-artifacts,detection,vendor,true,1057,3070,41,3029,0,1129,1941,0,0.3678
+ditekshen-detection,detection,individual,false,8,1560,0,1560,0,1555,5,0,0.9968
+reversinglabs-yara-rules,detection,vendor,false,310,1240,0,1240,0,309,931,0,0.2492
+t4d-phishingkit-yara,detection,individual,true,935,935,0,935,0,925,10,0,0.9893
+kevoreilly-capev2,detection,community,true,116,145,0,145,0,134,11,0,0.9241
+bartblaze-yara-rules,detection,individual,true,110,142,0,142,0,142,0,0,1.0
+russianpanda95-yara-rules,detection,individual,true,119,119,0,119,0,95,24,0,0.7983
+eset-malware-ioc,ioc,vendor,false,24,117,0,117,0,117,0,0,1.0
+embee-research-yara,detection,individual,false,47,47,0,47,0,31,16,0,0.6596
+avast-ioc,ioc,vendor,false,2,31,0,31,0,31,0,0,1.0
+delivr-to-detections,detection,vendor,false,13,15,0,15,0,0,15,0,0.0

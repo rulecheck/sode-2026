@@ -1,0 +1,8 @@
+check_id,check_name,is_critical,finding_kind,failing_rules,repos_affected,total_yara_rules,share
+R0407,rule-identity-unique,false,hard_failure,6645,2,16945,0.3922
+R0102,rule-severity-set,false,hard_failure,3077,1,16945,0.1816
+R0101,rule-description-set,false,hard_failure,2026,4,16945,0.1196
+Q0101,query-boolean-precedence-clear,false,graded_warning,160,5,16945,0.0094
+Q0219,query-detection-satisfiable,false,hard_failure,10,2,16945,0.0006
+R0100,rule-tags-set,false,hard_failure,10,1,16945,0.0006
+Q0210,query-patterns-valid,false,hard_failure,1,1,16945,0.0001

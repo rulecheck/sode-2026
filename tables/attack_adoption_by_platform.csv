@@ -1,0 +1,1121 @@
+repo,version,released,platform,baseline_techniques_on_platform,new_techniques,adopted,adopted_30d,adopted_90d,adopted_180d
+0xanalyst-defenderatpqueries,19.0,2026-04-28,Containers,7,1,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,ESXi,10,3,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,IaaS,7,4,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,Identity Provider,3,1,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,Linux,22,12,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,Network Devices,9,4,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,Office Suite,6,4,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,SaaS,5,4,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,Windows,29,14,0,0,0,0
+0xanalyst-defenderatpqueries,19.0,2026-04-28,macOS,21,11,0,0,0,0
+0xanalyst-defenderatpqueries,20.0,2026-11-05,Identity Provider,3,1,0,,,
+0xanalyst-defenderatpqueries,20.0,2026-11-05,Office Suite,6,1,0,,,
+0xanalyst-defenderatpqueries,20.0,2026-11-05,PRE,0,1,0,,,
+0xanalyst-defenderatpqueries,20.0,2026-11-05,SaaS,5,8,0,,,
+0xanalyst-defenderatpqueries,20.0,2026-11-05,Windows,29,4,0,,,
+agent-threat-rules,19.0,2026-04-28,Containers,0,1,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,Linux,0,12,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,Windows,0,14,0,0,0,0
+agent-threat-rules,19.0,2026-04-28,macOS,0,11,0,0,0,0
+agent-threat-rules,20.0,2026-11-05,Identity Provider,0,1,0,,,
+agent-threat-rules,20.0,2026-11-05,Office Suite,0,1,0,,,
+agent-threat-rules,20.0,2026-11-05,PRE,0,1,0,,,
+agent-threat-rules,20.0,2026-11-05,SaaS,0,8,0,,,
+agent-threat-rules,20.0,2026-11-05,Windows,0,4,0,,,
+alexverboon-hunting-queries,19.0,2026-04-28,Containers,11,1,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,ESXi,19,3,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,IaaS,14,4,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,Identity Provider,13,1,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,Linux,30,12,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,Network Devices,18,4,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,Office Suite,15,4,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,PRE,4,4,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,SaaS,14,4,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,Windows,35,14,0,0,0,0
+alexverboon-hunting-queries,19.0,2026-04-28,macOS,30,11,0,0,0,0
+alexverboon-hunting-queries,20.0,2026-11-05,Identity Provider,13,1,0,,,
+alexverboon-hunting-queries,20.0,2026-11-05,Office Suite,15,1,0,,,
+alexverboon-hunting-queries,20.0,2026-11-05,PRE,4,1,0,,,
+alexverboon-hunting-queries,20.0,2026-11-05,SaaS,14,8,0,,,
+alexverboon-hunting-queries,20.0,2026-11-05,Windows,36,4,0,,,
+anvilogic-armory,19.0,2026-04-28,Containers,39,1,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,ESXi,75,3,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,IaaS,69,4,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,Identity Provider,35,1,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,Linux,169,12,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,Network Devices,54,4,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,Office Suite,49,4,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,PRE,0,4,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,SaaS,46,4,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,Windows,224,14,0,0,0,0
+anvilogic-armory,19.0,2026-04-28,macOS,163,11,0,0,0,0
+anvilogic-armory,20.0,2026-11-05,Identity Provider,35,1,0,,,
+anvilogic-armory,20.0,2026-11-05,Office Suite,49,1,0,,,
+anvilogic-armory,20.0,2026-11-05,PRE,0,1,0,,,
+anvilogic-armory,20.0,2026-11-05,SaaS,46,8,0,,,
+anvilogic-armory,20.0,2026-11-05,Windows,225,4,0,,,
+atomic-red-team,19.0,2026-04-28,Containers,29,1,1,1,1,1
+atomic-red-team,19.0,2026-04-28,ESXi,70,3,3,3,3,3
+atomic-red-team,19.0,2026-04-28,IaaS,47,4,2,2,2,2
+atomic-red-team,19.0,2026-04-28,Identity Provider,21,1,1,1,1,1
+atomic-red-team,19.0,2026-04-28,Linux,172,12,8,7,7,7
+atomic-red-team,19.0,2026-04-28,Network Devices,52,4,3,3,3,3
+atomic-red-team,19.0,2026-04-28,Office Suite,37,4,1,1,1,1
+atomic-red-team,19.0,2026-04-28,PRE,2,4,0,0,0,0
+atomic-red-team,19.0,2026-04-28,SaaS,27,4,1,1,1,1
+atomic-red-team,19.0,2026-04-28,Windows,271,14,10,8,8,9
+atomic-red-team,19.0,2026-04-28,macOS,177,11,7,6,6,6
+atomic-red-team,20.0,2026-11-05,Identity Provider,21,1,0,,,
+atomic-red-team,20.0,2026-11-05,Office Suite,37,1,0,,,
+atomic-red-team,20.0,2026-11-05,PRE,2,1,0,,,
+atomic-red-team,20.0,2026-11-05,SaaS,27,8,0,,,
+atomic-red-team,20.0,2026-11-05,Windows,272,4,0,,,
+auth0-customer-detections,19.0,2026-04-28,Containers,10,1,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,ESXi,6,3,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,IaaS,15,4,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,Identity Provider,12,1,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,Linux,12,12,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,Network Devices,6,4,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,Office Suite,13,4,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,PRE,0,4,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,SaaS,11,4,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,Windows,12,14,0,0,0,0
+auth0-customer-detections,19.0,2026-04-28,macOS,11,11,0,0,0,0
+auth0-customer-detections,20.0,2026-11-05,Identity Provider,12,1,0,,,
+auth0-customer-detections,20.0,2026-11-05,Office Suite,13,1,0,,,
+auth0-customer-detections,20.0,2026-11-05,PRE,0,1,0,,,
+auth0-customer-detections,20.0,2026-11-05,SaaS,11,8,0,,,
+auth0-customer-detections,20.0,2026-11-05,Windows,12,4,0,,,
+avast-ioc,19.0,2026-04-28,Containers,0,1,0,0,0,0
+avast-ioc,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+avast-ioc,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+avast-ioc,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+avast-ioc,19.0,2026-04-28,Linux,0,12,0,0,0,0
+avast-ioc,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+avast-ioc,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+avast-ioc,19.0,2026-04-28,PRE,0,4,0,0,0,0
+avast-ioc,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+avast-ioc,19.0,2026-04-28,Windows,0,14,0,0,0,0
+avast-ioc,19.0,2026-04-28,macOS,0,11,0,0,0,0
+avast-ioc,20.0,2026-11-05,Identity Provider,0,1,0,,,
+avast-ioc,20.0,2026-11-05,Office Suite,0,1,0,,,
+avast-ioc,20.0,2026-11-05,PRE,0,1,0,,,
+avast-ioc,20.0,2026-11-05,SaaS,0,8,0,,,
+avast-ioc,20.0,2026-11-05,Windows,0,4,0,,,
+azure-security-copilot,19.0,2026-04-28,Containers,0,1,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,Linux,0,12,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,PRE,0,4,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,Windows,0,14,0,0,0,0
+azure-security-copilot,19.0,2026-04-28,macOS,0,11,0,0,0,0
+azure-security-copilot,20.0,2026-11-05,Identity Provider,0,1,0,,,
+azure-security-copilot,20.0,2026-11-05,Office Suite,0,1,0,,,
+azure-security-copilot,20.0,2026-11-05,PRE,0,1,0,,,
+azure-security-copilot,20.0,2026-11-05,SaaS,0,8,0,,,
+azure-security-copilot,20.0,2026-11-05,Windows,0,4,0,,,
+azure-sentinel,19.0,2026-04-28,Containers,37,1,0,0,0,0
+azure-sentinel,19.0,2026-04-28,ESXi,82,3,0,0,0,0
+azure-sentinel,19.0,2026-04-28,IaaS,70,4,1,0,1,1
+azure-sentinel,19.0,2026-04-28,Identity Provider,36,1,0,0,0,0
+azure-sentinel,19.0,2026-04-28,Linux,180,12,0,0,0,0
+azure-sentinel,19.0,2026-04-28,Network Devices,57,4,0,0,0,0
+azure-sentinel,19.0,2026-04-28,Office Suite,48,4,0,0,0,0
+azure-sentinel,19.0,2026-04-28,PRE,29,4,0,0,0,0
+azure-sentinel,19.0,2026-04-28,SaaS,47,4,0,0,0,0
+azure-sentinel,19.0,2026-04-28,Windows,241,14,0,0,0,0
+azure-sentinel,19.0,2026-04-28,macOS,179,11,0,0,0,0
+azure-sentinel,20.0,2026-11-05,Identity Provider,36,1,0,,,
+azure-sentinel,20.0,2026-11-05,Office Suite,48,1,0,,,
+azure-sentinel,20.0,2026-11-05,PRE,29,1,0,,,
+azure-sentinel,20.0,2026-11-05,SaaS,47,8,0,,,
+azure-sentinel,20.0,2026-11-05,Windows,242,4,0,,,
+bartblaze-yara-rules,19.0,2026-04-28,Containers,0,1,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,Linux,1,12,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,Windows,1,14,0,0,0,0
+bartblaze-yara-rules,19.0,2026-04-28,macOS,1,11,0,0,0,0
+bartblaze-yara-rules,20.0,2026-11-05,Identity Provider,0,1,0,,,
+bartblaze-yara-rules,20.0,2026-11-05,Office Suite,0,1,0,,,
+bartblaze-yara-rules,20.0,2026-11-05,PRE,0,1,0,,,
+bartblaze-yara-rules,20.0,2026-11-05,SaaS,0,8,0,,,
+bartblaze-yara-rules,20.0,2026-11-05,Windows,1,4,0,,,
+benscha-kqladvancedhunting,19.0,2026-04-28,Containers,6,1,1,0,1,1
+benscha-kqladvancedhunting,19.0,2026-04-28,ESXi,6,3,2,0,2,2
+benscha-kqladvancedhunting,19.0,2026-04-28,IaaS,5,4,1,0,1,1
+benscha-kqladvancedhunting,19.0,2026-04-28,Identity Provider,6,1,0,0,0,0
+benscha-kqladvancedhunting,19.0,2026-04-28,Linux,20,12,2,0,2,2
+benscha-kqladvancedhunting,19.0,2026-04-28,Network Devices,7,4,2,0,2,2
+benscha-kqladvancedhunting,19.0,2026-04-28,Office Suite,6,4,0,0,0,0
+benscha-kqladvancedhunting,19.0,2026-04-28,PRE,0,4,0,0,0,0
+benscha-kqladvancedhunting,19.0,2026-04-28,SaaS,6,4,0,0,0,0
+benscha-kqladvancedhunting,19.0,2026-04-28,Windows,27,14,2,0,2,2
+benscha-kqladvancedhunting,19.0,2026-04-28,macOS,22,11,2,0,2,2
+benscha-kqladvancedhunting,20.0,2026-11-05,Identity Provider,6,1,0,,,
+benscha-kqladvancedhunting,20.0,2026-11-05,Office Suite,6,1,0,,,
+benscha-kqladvancedhunting,20.0,2026-11-05,PRE,0,1,0,,,
+benscha-kqladvancedhunting,20.0,2026-11-05,SaaS,6,8,0,,,
+benscha-kqladvancedhunting,20.0,2026-11-05,Windows,27,4,0,,,
+bert-janp-hunting-queries,19.0,2026-04-28,Containers,14,1,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,ESXi,20,3,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,IaaS,25,4,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,Identity Provider,17,1,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,Linux,50,12,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,Network Devices,22,4,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,Office Suite,22,4,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,SaaS,17,4,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,Windows,69,14,0,0,0,0
+bert-janp-hunting-queries,19.0,2026-04-28,macOS,50,11,0,0,0,0
+bert-janp-hunting-queries,20.0,2026-11-05,Identity Provider,17,1,0,,,
+bert-janp-hunting-queries,20.0,2026-11-05,Office Suite,22,1,0,,,
+bert-janp-hunting-queries,20.0,2026-11-05,PRE,0,1,0,,,
+bert-janp-hunting-queries,20.0,2026-11-05,SaaS,17,8,0,,,
+bert-janp-hunting-queries,20.0,2026-11-05,Windows,69,4,0,,,
+byteray-query-hub,19.0,2026-04-28,Containers,6,1,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,ESXi,9,3,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,IaaS,7,4,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,Identity Provider,5,1,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,Linux,19,12,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,Network Devices,9,4,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,Office Suite,5,4,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,PRE,1,4,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,SaaS,5,4,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,Windows,35,14,0,0,0,0
+byteray-query-hub,19.0,2026-04-28,macOS,19,11,0,0,0,0
+byteray-query-hub,20.0,2026-11-05,Identity Provider,5,1,0,,,
+byteray-query-hub,20.0,2026-11-05,Office Suite,5,1,0,,,
+byteray-query-hub,20.0,2026-11-05,PRE,1,1,0,,,
+byteray-query-hub,20.0,2026-11-05,SaaS,5,8,0,,,
+byteray-query-hub,20.0,2026-11-05,Windows,35,4,0,,,
+chainguard-osquery-defense-kit,19.0,2026-04-28,Containers,8,1,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,ESXi,15,3,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,IaaS,8,4,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,Identity Provider,4,1,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,Linux,26,12,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,Network Devices,10,4,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,Office Suite,7,4,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,PRE,0,4,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,SaaS,4,4,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,Windows,26,14,0,0,0,0
+chainguard-osquery-defense-kit,19.0,2026-04-28,macOS,25,11,0,0,0,0
+chainguard-osquery-defense-kit,20.0,2026-11-05,Identity Provider,4,1,0,,,
+chainguard-osquery-defense-kit,20.0,2026-11-05,Office Suite,7,1,0,,,
+chainguard-osquery-defense-kit,20.0,2026-11-05,PRE,0,1,0,,,
+chainguard-osquery-defense-kit,20.0,2026-11-05,SaaS,4,8,0,,,
+chainguard-osquery-defense-kit,20.0,2026-11-05,Windows,26,4,0,,,
+chronicle-detection-rules,19.0,2026-04-28,Containers,19,1,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,ESXi,29,3,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,IaaS,36,4,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,Identity Provider,22,1,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,Linux,50,12,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,Network Devices,26,4,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,Office Suite,26,4,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,PRE,2,4,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,SaaS,27,4,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,Windows,63,14,0,0,0,0
+chronicle-detection-rules,19.0,2026-04-28,macOS,49,11,0,0,0,0
+chronicle-detection-rules,20.0,2026-11-05,Identity Provider,22,1,0,,,
+chronicle-detection-rules,20.0,2026-11-05,Office Suite,26,1,0,,,
+chronicle-detection-rules,20.0,2026-11-05,PRE,2,1,0,,,
+chronicle-detection-rules,20.0,2026-11-05,SaaS,27,8,0,,,
+chronicle-detection-rules,20.0,2026-11-05,Windows,63,4,0,,,
+cisco-talos-osquery,19.0,2026-04-28,Containers,16,1,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,ESXi,34,3,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,IaaS,18,4,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,Identity Provider,8,1,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,Linux,71,12,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,Network Devices,21,4,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,Office Suite,9,4,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,PRE,2,4,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,SaaS,7,4,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,Windows,86,14,0,0,0,0
+cisco-talos-osquery,19.0,2026-04-28,macOS,72,11,0,0,0,0
+cisco-talos-osquery,20.0,2026-11-05,Identity Provider,8,1,0,,,
+cisco-talos-osquery,20.0,2026-11-05,Office Suite,9,1,0,,,
+cisco-talos-osquery,20.0,2026-11-05,PRE,2,1,0,,,
+cisco-talos-osquery,20.0,2026-11-05,SaaS,7,8,0,,,
+cisco-talos-osquery,20.0,2026-11-05,Windows,86,4,0,,,
+cloud-architekt-azuresentinel,19.0,2026-04-28,Containers,10,1,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,ESXi,6,3,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,IaaS,12,4,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,Identity Provider,9,1,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,Linux,10,12,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,Network Devices,7,4,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,Office Suite,10,4,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,PRE,0,4,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,SaaS,10,4,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,Windows,10,14,0,0,0,0
+cloud-architekt-azuresentinel,19.0,2026-04-28,macOS,9,11,0,0,0,0
+cloud-architekt-azuresentinel,20.0,2026-11-05,Identity Provider,9,1,0,,,
+cloud-architekt-azuresentinel,20.0,2026-11-05,Office Suite,10,1,0,,,
+cloud-architekt-azuresentinel,20.0,2026-11-05,PRE,0,1,0,,,
+cloud-architekt-azuresentinel,20.0,2026-11-05,SaaS,10,8,0,,,
+cloud-architekt-azuresentinel,20.0,2026-11-05,Windows,10,4,0,,,
+cyb3r-monk-threat-hunting,19.0,2026-04-28,Containers,0,1,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,IaaS,1,4,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,Identity Provider,2,1,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,Linux,3,12,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,Network Devices,1,4,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,Office Suite,2,4,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,PRE,0,4,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,SaaS,2,4,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,Windows,8,14,0,0,0,0
+cyb3r-monk-threat-hunting,19.0,2026-04-28,macOS,3,11,0,0,0,0
+cyb3r-monk-threat-hunting,20.0,2026-11-05,Identity Provider,2,1,0,,,
+cyb3r-monk-threat-hunting,20.0,2026-11-05,Office Suite,2,1,0,,,
+cyb3r-monk-threat-hunting,20.0,2026-11-05,PRE,0,1,0,,,
+cyb3r-monk-threat-hunting,20.0,2026-11-05,SaaS,2,8,0,,,
+cyb3r-monk-threat-hunting,20.0,2026-11-05,Windows,8,4,0,,,
+cyb3rmik3-kql-queries,19.0,2026-04-28,Containers,1,1,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,ESXi,8,3,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,IaaS,5,4,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,Identity Provider,4,1,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,Linux,16,12,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,Network Devices,4,4,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,Office Suite,4,4,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,SaaS,5,4,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,Windows,23,14,0,0,0,0
+cyb3rmik3-kql-queries,19.0,2026-04-28,macOS,16,11,0,0,0,0
+cyb3rmik3-kql-queries,20.0,2026-11-05,Identity Provider,4,1,0,,,
+cyb3rmik3-kql-queries,20.0,2026-11-05,Office Suite,4,1,0,,,
+cyb3rmik3-kql-queries,20.0,2026-11-05,PRE,0,1,0,,,
+cyb3rmik3-kql-queries,20.0,2026-11-05,SaaS,5,8,0,,,
+cyb3rmik3-kql-queries,20.0,2026-11-05,Windows,23,4,0,,,
+dalonso-security-repo,19.0,2026-04-28,Containers,0,1,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,Linux,0,12,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,PRE,0,4,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,Windows,0,14,0,0,0,0
+dalonso-security-repo,19.0,2026-04-28,macOS,0,11,0,0,0,0
+dalonso-security-repo,20.0,2026-11-05,Identity Provider,0,1,0,,,
+dalonso-security-repo,20.0,2026-11-05,Office Suite,0,1,0,,,
+dalonso-security-repo,20.0,2026-11-05,PRE,0,1,0,,,
+dalonso-security-repo,20.0,2026-11-05,SaaS,0,8,0,,,
+dalonso-security-repo,20.0,2026-11-05,Windows,0,4,0,,,
+delivr-to-detections,19.0,2026-04-28,Containers,0,1,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,Linux,1,12,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,PRE,0,4,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,Windows,1,14,0,0,0,0
+delivr-to-detections,19.0,2026-04-28,macOS,1,11,0,0,0,0
+delivr-to-detections,20.0,2026-11-05,Identity Provider,0,1,0,,,
+delivr-to-detections,20.0,2026-11-05,Office Suite,0,1,0,,,
+delivr-to-detections,20.0,2026-11-05,PRE,0,1,0,,,
+delivr-to-detections,20.0,2026-11-05,SaaS,0,8,0,,,
+delivr-to-detections,20.0,2026-11-05,Windows,1,4,0,,,
+ditekshen-detection,19.0,2026-04-28,Containers,0,1,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,Linux,0,12,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,PRE,0,4,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,Windows,2,14,0,0,0,0
+ditekshen-detection,19.0,2026-04-28,macOS,0,11,0,0,0,0
+ditekshen-detection,20.0,2026-11-05,Identity Provider,0,1,0,,,
+ditekshen-detection,20.0,2026-11-05,Office Suite,0,1,0,,,
+ditekshen-detection,20.0,2026-11-05,PRE,0,1,0,,,
+ditekshen-detection,20.0,2026-11-05,SaaS,0,8,0,,,
+ditekshen-detection,20.0,2026-11-05,Windows,2,4,0,,,
+elastic-detection-rules,19.0,2026-04-28,Containers,40,1,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,ESXi,85,3,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,IaaS,79,4,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,Identity Provider,41,1,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,Linux,216,12,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,Network Devices,62,4,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,Office Suite,61,4,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,PRE,13,4,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,SaaS,53,4,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,Windows,293,14,0,0,0,0
+elastic-detection-rules,19.0,2026-04-28,macOS,215,11,0,0,0,0
+elastic-detection-rules,20.0,2026-11-05,Identity Provider,41,1,0,,,
+elastic-detection-rules,20.0,2026-11-05,Office Suite,61,1,0,,,
+elastic-detection-rules,20.0,2026-11-05,PRE,13,1,0,,,
+elastic-detection-rules,20.0,2026-11-05,SaaS,53,8,0,,,
+elastic-detection-rules,20.0,2026-11-05,Windows,294,4,0,,,
+elastic-protections-artifacts,19.0,2026-04-28,Containers,19,1,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,ESXi,50,3,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,IaaS,27,4,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,Identity Provider,13,1,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,Linux,145,12,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,Network Devices,35,4,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,Office Suite,22,4,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,PRE,0,4,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,SaaS,18,4,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,Windows,199,14,0,0,0,0
+elastic-protections-artifacts,19.0,2026-04-28,macOS,152,11,0,0,0,0
+elastic-protections-artifacts,20.0,2026-11-05,Identity Provider,13,1,0,,,
+elastic-protections-artifacts,20.0,2026-11-05,Office Suite,22,1,0,,,
+elastic-protections-artifacts,20.0,2026-11-05,PRE,0,1,0,,,
+elastic-protections-artifacts,20.0,2026-11-05,SaaS,18,8,0,,,
+elastic-protections-artifacts,20.0,2026-11-05,Windows,200,4,0,,,
+embee-research-yara,19.0,2026-04-28,Containers,0,1,0,0,0,0
+embee-research-yara,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+embee-research-yara,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+embee-research-yara,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+embee-research-yara,19.0,2026-04-28,Linux,0,12,0,0,0,0
+embee-research-yara,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+embee-research-yara,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+embee-research-yara,19.0,2026-04-28,PRE,0,4,0,0,0,0
+embee-research-yara,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+embee-research-yara,19.0,2026-04-28,Windows,0,14,0,0,0,0
+embee-research-yara,19.0,2026-04-28,macOS,0,11,0,0,0,0
+embee-research-yara,20.0,2026-11-05,Identity Provider,0,1,0,,,
+embee-research-yara,20.0,2026-11-05,Office Suite,0,1,0,,,
+embee-research-yara,20.0,2026-11-05,PRE,0,1,0,,,
+embee-research-yara,20.0,2026-11-05,SaaS,0,8,0,,,
+embee-research-yara,20.0,2026-11-05,Windows,0,4,0,,,
+emilianomema7-td-th-kql,19.0,2026-04-28,Containers,0,1,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,Linux,0,12,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,PRE,0,4,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,Windows,0,14,0,0,0,0
+emilianomema7-td-th-kql,19.0,2026-04-28,macOS,0,11,0,0,0,0
+emilianomema7-td-th-kql,20.0,2026-11-05,Identity Provider,0,1,0,,,
+emilianomema7-td-th-kql,20.0,2026-11-05,Office Suite,0,1,0,,,
+emilianomema7-td-th-kql,20.0,2026-11-05,PRE,0,1,0,,,
+emilianomema7-td-th-kql,20.0,2026-11-05,SaaS,0,8,0,,,
+emilianomema7-td-th-kql,20.0,2026-11-05,Windows,0,4,0,,,
+ep3p-sentinel-kql,19.0,2026-04-28,Containers,0,1,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,Linux,0,12,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,PRE,0,4,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,Windows,0,14,0,0,0,0
+ep3p-sentinel-kql,19.0,2026-04-28,macOS,0,11,0,0,0,0
+ep3p-sentinel-kql,20.0,2026-11-05,Identity Provider,0,1,0,,,
+ep3p-sentinel-kql,20.0,2026-11-05,Office Suite,0,1,0,,,
+ep3p-sentinel-kql,20.0,2026-11-05,PRE,0,1,0,,,
+ep3p-sentinel-kql,20.0,2026-11-05,SaaS,0,8,0,,,
+ep3p-sentinel-kql,20.0,2026-11-05,Windows,0,4,0,,,
+eset-malware-ioc,19.0,2026-04-28,Containers,0,1,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,ESXi,1,3,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,Linux,3,12,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,PRE,0,4,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,Windows,15,14,0,0,0,0
+eset-malware-ioc,19.0,2026-04-28,macOS,3,11,0,0,0,0
+eset-malware-ioc,20.0,2026-11-05,Identity Provider,0,1,0,,,
+eset-malware-ioc,20.0,2026-11-05,Office Suite,0,1,0,,,
+eset-malware-ioc,20.0,2026-11-05,PRE,0,1,0,,,
+eset-malware-ioc,20.0,2026-11-05,SaaS,0,8,0,,,
+eset-malware-ioc,20.0,2026-11-05,Windows,15,4,0,,,
+falcosecurity-rules,19.0,2026-04-28,Containers,13,1,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,ESXi,13,3,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,IaaS,13,4,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,Identity Provider,4,1,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,Linux,34,12,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,Network Devices,15,4,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,Office Suite,5,4,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,SaaS,6,4,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,Windows,26,14,0,0,0,0
+falcosecurity-rules,19.0,2026-04-28,macOS,32,11,0,0,0,0
+falcosecurity-rules,20.0,2026-11-05,Identity Provider,4,1,0,,,
+falcosecurity-rules,20.0,2026-11-05,Office Suite,5,1,0,,,
+falcosecurity-rules,20.0,2026-11-05,PRE,0,1,0,,,
+falcosecurity-rules,20.0,2026-11-05,SaaS,6,8,0,,,
+falcosecurity-rules,20.0,2026-11-05,Windows,26,4,0,,,
+gcp-security-analytics,19.0,2026-04-28,Containers,9,1,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,ESXi,10,3,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,IaaS,17,4,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,Identity Provider,10,1,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,Linux,17,12,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,Network Devices,10,4,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,Office Suite,11,4,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,PRE,0,4,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,SaaS,11,4,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,Windows,20,14,0,0,0,0
+gcp-security-analytics,19.0,2026-04-28,macOS,17,11,0,0,0,0
+gcp-security-analytics,20.0,2026-11-05,Identity Provider,10,1,0,,,
+gcp-security-analytics,20.0,2026-11-05,Office Suite,11,1,0,,,
+gcp-security-analytics,20.0,2026-11-05,PRE,0,1,0,,,
+gcp-security-analytics,20.0,2026-11-05,SaaS,11,8,0,,,
+gcp-security-analytics,20.0,2026-11-05,Windows,20,4,0,,,
+gokselatakan-cortex-xql,19.0,2026-04-28,Containers,0,1,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,Linux,0,12,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,PRE,0,4,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,Windows,0,14,0,0,0,0
+gokselatakan-cortex-xql,19.0,2026-04-28,macOS,0,11,0,0,0,0
+gokselatakan-cortex-xql,20.0,2026-11-05,Identity Provider,0,1,0,,,
+gokselatakan-cortex-xql,20.0,2026-11-05,Office Suite,0,1,0,,,
+gokselatakan-cortex-xql,20.0,2026-11-05,PRE,0,1,0,,,
+gokselatakan-cortex-xql,20.0,2026-11-05,SaaS,0,8,0,,,
+gokselatakan-cortex-xql,20.0,2026-11-05,Windows,0,4,0,,,
+hayabusa-rules,19.0,2026-04-28,Containers,31,1,1,1,1,1
+hayabusa-rules,19.0,2026-04-28,ESXi,78,3,1,1,1,1
+hayabusa-rules,19.0,2026-04-28,IaaS,42,4,1,1,1,1
+hayabusa-rules,19.0,2026-04-28,Identity Provider,21,1,0,0,0,0
+hayabusa-rules,19.0,2026-04-28,Linux,191,12,2,2,2,2
+hayabusa-rules,19.0,2026-04-28,Network Devices,58,4,1,1,1,1
+hayabusa-rules,19.0,2026-04-28,Office Suite,33,4,0,0,0,0
+hayabusa-rules,19.0,2026-04-28,PRE,14,4,0,0,0,0
+hayabusa-rules,19.0,2026-04-28,SaaS,26,4,0,0,0,0
+hayabusa-rules,19.0,2026-04-28,Windows,300,14,5,5,5,5
+hayabusa-rules,19.0,2026-04-28,macOS,188,11,2,2,2,2
+hayabusa-rules,20.0,2026-11-05,Identity Provider,21,1,0,,,
+hayabusa-rules,20.0,2026-11-05,Office Suite,33,1,0,,,
+hayabusa-rules,20.0,2026-11-05,PRE,14,1,0,,,
+hayabusa-rules,20.0,2026-11-05,SaaS,26,8,0,,,
+hayabusa-rules,20.0,2026-11-05,Windows,301,4,0,,,
+hybridbrothers-hunting-queries,19.0,2026-04-28,Containers,5,1,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,ESXi,6,3,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,IaaS,15,4,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,Identity Provider,11,1,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,Linux,20,12,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,Network Devices,5,4,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,Office Suite,10,4,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,SaaS,12,4,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,Windows,29,14,0,0,0,0
+hybridbrothers-hunting-queries,19.0,2026-04-28,macOS,20,11,0,0,0,0
+hybridbrothers-hunting-queries,20.0,2026-11-05,Identity Provider,11,1,0,,,
+hybridbrothers-hunting-queries,20.0,2026-11-05,Office Suite,10,1,0,,,
+hybridbrothers-hunting-queries,20.0,2026-11-05,PRE,0,1,0,,,
+hybridbrothers-hunting-queries,20.0,2026-11-05,SaaS,12,8,0,,,
+hybridbrothers-hunting-queries,20.0,2026-11-05,Windows,29,4,0,,,
+jkerai1-kql-queries,19.0,2026-04-28,Containers,0,1,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,Linux,0,12,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,Windows,0,14,0,0,0,0
+jkerai1-kql-queries,19.0,2026-04-28,macOS,0,11,0,0,0,0
+jkerai1-kql-queries,20.0,2026-11-05,Identity Provider,0,1,0,,,
+jkerai1-kql-queries,20.0,2026-11-05,Office Suite,0,1,0,,,
+jkerai1-kql-queries,20.0,2026-11-05,PRE,0,1,0,,,
+jkerai1-kql-queries,20.0,2026-11-05,SaaS,0,8,0,,,
+jkerai1-kql-queries,20.0,2026-11-05,Windows,0,4,0,,,
+joesecurity-sigma-rules,19.0,2026-04-28,Containers,0,1,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,Linux,0,12,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,Windows,0,14,0,0,0,0
+joesecurity-sigma-rules,19.0,2026-04-28,macOS,0,11,0,0,0,0
+joesecurity-sigma-rules,20.0,2026-11-05,Identity Provider,0,1,0,,,
+joesecurity-sigma-rules,20.0,2026-11-05,Office Suite,0,1,0,,,
+joesecurity-sigma-rules,20.0,2026-11-05,PRE,0,1,0,,,
+joesecurity-sigma-rules,20.0,2026-11-05,SaaS,0,8,0,,,
+joesecurity-sigma-rules,20.0,2026-11-05,Windows,0,4,0,,,
+kevoreilly-capev2,19.0,2026-04-28,Containers,0,1,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,Linux,0,12,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,PRE,0,4,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,Windows,0,14,0,0,0,0
+kevoreilly-capev2,19.0,2026-04-28,macOS,0,11,0,0,0,0
+kevoreilly-capev2,20.0,2026-11-05,Identity Provider,0,1,0,,,
+kevoreilly-capev2,20.0,2026-11-05,Office Suite,0,1,0,,,
+kevoreilly-capev2,20.0,2026-11-05,PRE,0,1,0,,,
+kevoreilly-capev2,20.0,2026-11-05,SaaS,0,8,0,,,
+kevoreilly-capev2,20.0,2026-11-05,Windows,0,4,0,,,
+lawndoc-advanced-hunting,19.0,2026-04-28,Containers,0,1,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,Linux,0,12,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,PRE,0,4,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,Windows,0,14,0,0,0,0
+lawndoc-advanced-hunting,19.0,2026-04-28,macOS,0,11,0,0,0,0
+lawndoc-advanced-hunting,20.0,2026-11-05,Identity Provider,0,1,0,,,
+lawndoc-advanced-hunting,20.0,2026-11-05,Office Suite,0,1,0,,,
+lawndoc-advanced-hunting,20.0,2026-11-05,PRE,0,1,0,,,
+lawndoc-advanced-hunting,20.0,2026-11-05,SaaS,0,8,0,,,
+lawndoc-advanced-hunting,20.0,2026-11-05,Windows,0,4,0,,,
+learningkijo-kql,19.0,2026-04-28,Containers,0,1,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,Linux,0,12,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,PRE,0,4,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,Windows,0,14,0,0,0,0
+learningkijo-kql,19.0,2026-04-28,macOS,0,11,0,0,0,0
+learningkijo-kql,20.0,2026-11-05,Identity Provider,0,1,0,,,
+learningkijo-kql,20.0,2026-11-05,Office Suite,0,1,0,,,
+learningkijo-kql,20.0,2026-11-05,PRE,0,1,0,,,
+learningkijo-kql,20.0,2026-11-05,SaaS,0,8,0,,,
+learningkijo-kql,20.0,2026-11-05,Windows,0,4,0,,,
+magicsword-loldrivers,19.0,2026-04-28,Containers,1,1,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,Linux,1,12,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,PRE,0,4,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,Windows,2,14,0,0,0,0
+magicsword-loldrivers,19.0,2026-04-28,macOS,1,11,0,0,0,0
+magicsword-loldrivers,20.0,2026-11-05,Identity Provider,0,1,0,,,
+magicsword-loldrivers,20.0,2026-11-05,Office Suite,0,1,0,,,
+magicsword-loldrivers,20.0,2026-11-05,PRE,0,1,0,,,
+magicsword-loldrivers,20.0,2026-11-05,SaaS,0,8,0,,,
+magicsword-loldrivers,20.0,2026-11-05,Windows,2,4,0,,,
+magicsword-lolrmm,19.0,2026-04-28,Containers,0,1,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,Linux,1,12,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,PRE,0,4,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,Windows,2,14,0,0,0,0
+magicsword-lolrmm,19.0,2026-04-28,macOS,1,11,0,0,0,0
+magicsword-lolrmm,20.0,2026-11-05,Identity Provider,0,1,0,,,
+magicsword-lolrmm,20.0,2026-11-05,Office Suite,0,1,0,,,
+magicsword-lolrmm,20.0,2026-11-05,PRE,0,1,0,,,
+magicsword-lolrmm,20.0,2026-11-05,SaaS,0,8,0,,,
+magicsword-lolrmm,20.0,2026-11-05,Windows,2,4,0,,,
+mdecrevoisier-sigma,19.0,2026-04-28,Containers,14,1,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,ESXi,37,3,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,IaaS,21,4,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,Identity Provider,11,1,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,Linux,65,12,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,Network Devices,23,4,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,Office Suite,15,4,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,PRE,0,4,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,SaaS,11,4,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,Windows,108,14,0,0,0,0
+mdecrevoisier-sigma,19.0,2026-04-28,macOS,62,11,0,0,0,0
+mdecrevoisier-sigma,20.0,2026-11-05,Identity Provider,11,1,0,,,
+mdecrevoisier-sigma,20.0,2026-11-05,Office Suite,15,1,0,,,
+mdecrevoisier-sigma,20.0,2026-11-05,PRE,0,1,0,,,
+mdecrevoisier-sigma,20.0,2026-11-05,SaaS,11,8,0,,,
+mdecrevoisier-sigma,20.0,2026-11-05,Windows,109,4,0,,,
+mikesxrs-open-source-yara,19.0,2026-04-28,Containers,0,1,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,Linux,0,12,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,PRE,0,4,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,Windows,0,14,0,0,0,0
+mikesxrs-open-source-yara,19.0,2026-04-28,macOS,0,11,0,0,0,0
+mikesxrs-open-source-yara,20.0,2026-11-05,Identity Provider,0,1,0,,,
+mikesxrs-open-source-yara,20.0,2026-11-05,Office Suite,0,1,0,,,
+mikesxrs-open-source-yara,20.0,2026-11-05,PRE,0,1,0,,,
+mikesxrs-open-source-yara,20.0,2026-11-05,SaaS,0,8,0,,,
+mikesxrs-open-source-yara,20.0,2026-11-05,Windows,0,4,0,,,
+neo23x0-signature-base,19.0,2026-04-28,Containers,1,1,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,ESXi,1,3,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,IaaS,1,4,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,Identity Provider,1,1,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,Linux,2,12,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,Network Devices,2,4,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,Office Suite,1,4,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,PRE,0,4,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,SaaS,1,4,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,Windows,3,14,0,0,0,0
+neo23x0-signature-base,19.0,2026-04-28,macOS,2,11,0,0,0,0
+neo23x0-signature-base,20.0,2026-11-05,Identity Provider,1,1,0,,,
+neo23x0-signature-base,20.0,2026-11-05,Office Suite,1,1,0,,,
+neo23x0-signature-base,20.0,2026-11-05,PRE,0,1,0,,,
+neo23x0-signature-base,20.0,2026-11-05,SaaS,1,8,0,,,
+neo23x0-signature-base,20.0,2026-11-05,Windows,3,4,0,,,
+nuclei-templates,19.0,2026-04-28,Containers,0,1,0,0,0,0
+nuclei-templates,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+nuclei-templates,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+nuclei-templates,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+nuclei-templates,19.0,2026-04-28,Linux,0,12,0,0,0,0
+nuclei-templates,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+nuclei-templates,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+nuclei-templates,19.0,2026-04-28,PRE,0,4,0,0,0,0
+nuclei-templates,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+nuclei-templates,19.0,2026-04-28,Windows,0,14,0,0,0,0
+nuclei-templates,19.0,2026-04-28,macOS,0,11,0,0,0,0
+nuclei-templates,20.0,2026-11-05,Identity Provider,0,1,0,,,
+nuclei-templates,20.0,2026-11-05,Office Suite,0,1,0,,,
+nuclei-templates,20.0,2026-11-05,PRE,0,1,0,,,
+nuclei-templates,20.0,2026-11-05,SaaS,0,8,0,,,
+nuclei-templates,20.0,2026-11-05,Windows,0,4,0,,,
+opensearch-security-analytics,19.0,2026-04-28,Containers,33,1,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,ESXi,85,3,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,IaaS,60,4,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,Identity Provider,35,1,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,Linux,203,12,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,Network Devices,62,4,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,Office Suite,45,4,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,PRE,14,4,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,SaaS,41,4,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,Windows,288,14,0,0,0,0
+opensearch-security-analytics,19.0,2026-04-28,macOS,202,11,0,0,0,0
+opensearch-security-analytics,20.0,2026-11-05,Identity Provider,35,1,0,,,
+opensearch-security-analytics,20.0,2026-11-05,Office Suite,45,1,0,,,
+opensearch-security-analytics,20.0,2026-11-05,PRE,14,1,0,,,
+opensearch-security-analytics,20.0,2026-11-05,SaaS,41,8,0,,,
+opensearch-security-analytics,20.0,2026-11-05,Windows,288,4,0,,,
+pan-unit42-iocs,19.0,2026-04-28,Containers,0,1,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,Linux,0,12,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,PRE,0,4,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,Windows,0,14,0,0,0,0
+pan-unit42-iocs,19.0,2026-04-28,macOS,0,11,0,0,0,0
+pan-unit42-iocs,20.0,2026-11-05,Identity Provider,0,1,0,,,
+pan-unit42-iocs,20.0,2026-11-05,Office Suite,0,1,0,,,
+pan-unit42-iocs,20.0,2026-11-05,PRE,0,1,0,,,
+pan-unit42-iocs,20.0,2026-11-05,SaaS,0,8,0,,,
+pan-unit42-iocs,20.0,2026-11-05,Windows,0,4,0,,,
+panther-analysis,19.0,2026-04-28,Containers,0,1,0,0,0,0
+panther-analysis,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+panther-analysis,19.0,2026-04-28,IaaS,1,4,0,0,0,0
+panther-analysis,19.0,2026-04-28,Identity Provider,1,1,0,0,0,0
+panther-analysis,19.0,2026-04-28,Linux,1,12,0,0,0,0
+panther-analysis,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+panther-analysis,19.0,2026-04-28,Office Suite,1,4,0,0,0,0
+panther-analysis,19.0,2026-04-28,PRE,0,4,0,0,0,0
+panther-analysis,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+panther-analysis,19.0,2026-04-28,Windows,1,14,0,0,0,0
+panther-analysis,19.0,2026-04-28,macOS,1,11,0,0,0,0
+panther-analysis,20.0,2026-11-05,Identity Provider,1,1,0,,,
+panther-analysis,20.0,2026-11-05,Office Suite,1,1,0,,,
+panther-analysis,20.0,2026-11-05,PRE,0,1,0,,,
+panther-analysis,20.0,2026-11-05,SaaS,0,8,0,,,
+panther-analysis,20.0,2026-11-05,Windows,1,4,0,,,
+phish-report-iok,19.0,2026-04-28,Containers,0,1,0,0,0,0
+phish-report-iok,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+phish-report-iok,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+phish-report-iok,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+phish-report-iok,19.0,2026-04-28,Linux,0,12,0,0,0,0
+phish-report-iok,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+phish-report-iok,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+phish-report-iok,19.0,2026-04-28,PRE,0,4,0,0,0,0
+phish-report-iok,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+phish-report-iok,19.0,2026-04-28,Windows,0,14,0,0,0,0
+phish-report-iok,19.0,2026-04-28,macOS,0,11,0,0,0,0
+phish-report-iok,20.0,2026-11-05,Identity Provider,0,1,0,,,
+phish-report-iok,20.0,2026-11-05,Office Suite,0,1,0,,,
+phish-report-iok,20.0,2026-11-05,PRE,0,1,0,,,
+phish-report-iok,20.0,2026-11-05,SaaS,0,8,0,,,
+phish-report-iok,20.0,2026-11-05,Windows,0,4,0,,,
+rabbitstack-fibratus,19.0,2026-04-28,Containers,0,1,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,Linux,0,12,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,PRE,0,4,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,Windows,0,14,0,0,0,0
+rabbitstack-fibratus,19.0,2026-04-28,macOS,0,11,0,0,0,0
+rabbitstack-fibratus,20.0,2026-11-05,Identity Provider,0,1,0,,,
+rabbitstack-fibratus,20.0,2026-11-05,Office Suite,0,1,0,,,
+rabbitstack-fibratus,20.0,2026-11-05,PRE,0,1,0,,,
+rabbitstack-fibratus,20.0,2026-11-05,SaaS,0,8,0,,,
+rabbitstack-fibratus,20.0,2026-11-05,Windows,0,4,0,,,
+reprise99-sentinel-queries,19.0,2026-04-28,Containers,0,1,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,Linux,0,12,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,Windows,0,14,0,0,0,0
+reprise99-sentinel-queries,19.0,2026-04-28,macOS,0,11,0,0,0,0
+reprise99-sentinel-queries,20.0,2026-11-05,Identity Provider,0,1,0,,,
+reprise99-sentinel-queries,20.0,2026-11-05,Office Suite,0,1,0,,,
+reprise99-sentinel-queries,20.0,2026-11-05,PRE,0,1,0,,,
+reprise99-sentinel-queries,20.0,2026-11-05,SaaS,0,8,0,,,
+reprise99-sentinel-queries,20.0,2026-11-05,Windows,0,4,0,,,
+reversinglabs-yara-rules,19.0,2026-04-28,Containers,0,1,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,Linux,0,12,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,Windows,0,14,0,0,0,0
+reversinglabs-yara-rules,19.0,2026-04-28,macOS,0,11,0,0,0,0
+reversinglabs-yara-rules,20.0,2026-11-05,Identity Provider,0,1,0,,,
+reversinglabs-yara-rules,20.0,2026-11-05,Office Suite,0,1,0,,,
+reversinglabs-yara-rules,20.0,2026-11-05,PRE,0,1,0,,,
+reversinglabs-yara-rules,20.0,2026-11-05,SaaS,0,8,0,,,
+reversinglabs-yara-rules,20.0,2026-11-05,Windows,0,4,0,,,
+rod-trent-sentinelkql,19.0,2026-04-28,Containers,0,1,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,Linux,0,12,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,PRE,0,4,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,Windows,0,14,0,0,0,0
+rod-trent-sentinelkql,19.0,2026-04-28,macOS,0,11,0,0,0,0
+rod-trent-sentinelkql,20.0,2026-11-05,Identity Provider,0,1,0,,,
+rod-trent-sentinelkql,20.0,2026-11-05,Office Suite,0,1,0,,,
+rod-trent-sentinelkql,20.0,2026-11-05,PRE,0,1,0,,,
+rod-trent-sentinelkql,20.0,2026-11-05,SaaS,0,8,0,,,
+rod-trent-sentinelkql,20.0,2026-11-05,Windows,0,4,0,,,
+russianpanda95-yara-rules,19.0,2026-04-28,Containers,0,1,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,Linux,0,12,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,Windows,0,14,0,0,0,0
+russianpanda95-yara-rules,19.0,2026-04-28,macOS,0,11,0,0,0,0
+russianpanda95-yara-rules,20.0,2026-11-05,Identity Provider,0,1,0,,,
+russianpanda95-yara-rules,20.0,2026-11-05,Office Suite,0,1,0,,,
+russianpanda95-yara-rules,20.0,2026-11-05,PRE,0,1,0,,,
+russianpanda95-yara-rules,20.0,2026-11-05,SaaS,0,8,0,,,
+russianpanda95-yara-rules,20.0,2026-11-05,Windows,0,4,0,,,
+sam0x90-cb-threat-hunting,19.0,2026-04-28,Containers,14,1,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,ESXi,28,3,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,IaaS,15,4,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,Identity Provider,6,1,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,Linux,62,12,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,Network Devices,20,4,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,Office Suite,9,4,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,PRE,0,4,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,SaaS,8,4,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,Windows,101,14,0,0,0,0
+sam0x90-cb-threat-hunting,19.0,2026-04-28,macOS,60,11,0,0,0,0
+sam0x90-cb-threat-hunting,20.0,2026-11-05,Identity Provider,6,1,0,,,
+sam0x90-cb-threat-hunting,20.0,2026-11-05,Office Suite,9,1,0,,,
+sam0x90-cb-threat-hunting,20.0,2026-11-05,PRE,0,1,0,,,
+sam0x90-cb-threat-hunting,20.0,2026-11-05,SaaS,8,8,0,,,
+sam0x90-cb-threat-hunting,20.0,2026-11-05,Windows,101,4,0,,,
+secvyn-kql-security-detections,19.0,2026-04-28,Containers,7,1,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,ESXi,12,3,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,IaaS,10,4,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,Identity Provider,8,1,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,Linux,25,12,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,Network Devices,12,4,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,Office Suite,9,4,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,PRE,3,4,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,SaaS,9,4,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,Windows,34,14,0,0,0,0
+secvyn-kql-security-detections,19.0,2026-04-28,macOS,25,11,0,0,0,0
+secvyn-kql-security-detections,20.0,2026-11-05,Identity Provider,8,1,0,,,
+secvyn-kql-security-detections,20.0,2026-11-05,Office Suite,9,1,0,,,
+secvyn-kql-security-detections,20.0,2026-11-05,PRE,3,1,0,,,
+secvyn-kql-security-detections,20.0,2026-11-05,SaaS,9,8,0,,,
+secvyn-kql-security-detections,20.0,2026-11-05,Windows,34,4,0,,,
+secvyn-new-kql-detections,19.0,2026-04-28,Containers,0,1,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,Linux,0,12,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,PRE,0,4,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,Windows,0,14,0,0,0,0
+secvyn-new-kql-detections,19.0,2026-04-28,macOS,0,11,0,0,0,0
+secvyn-new-kql-detections,20.0,2026-11-05,Identity Provider,0,1,0,,,
+secvyn-new-kql-detections,20.0,2026-11-05,Office Suite,0,1,0,,,
+secvyn-new-kql-detections,20.0,2026-11-05,PRE,0,1,0,,,
+secvyn-new-kql-detections,20.0,2026-11-05,SaaS,0,8,0,,,
+secvyn-new-kql-detections,20.0,2026-11-05,Windows,0,4,0,,,
+semgrep-detection-scripts,19.0,2026-04-28,Containers,0,1,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,Linux,0,12,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,PRE,0,4,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,Windows,0,14,0,0,0,0
+semgrep-detection-scripts,19.0,2026-04-28,macOS,0,11,0,0,0,0
+semgrep-detection-scripts,20.0,2026-11-05,Identity Provider,0,1,0,,,
+semgrep-detection-scripts,20.0,2026-11-05,Office Suite,0,1,0,,,
+semgrep-detection-scripts,20.0,2026-11-05,PRE,0,1,0,,,
+semgrep-detection-scripts,20.0,2026-11-05,SaaS,0,8,0,,,
+semgrep-detection-scripts,20.0,2026-11-05,Windows,0,4,0,,,
+sergio-albea-kql-queries,19.0,2026-04-28,Containers,0,1,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,ESXi,3,3,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,Identity Provider,1,1,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,Linux,5,12,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,Network Devices,3,4,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,Office Suite,1,4,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,PRE,0,4,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,SaaS,1,4,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,Windows,5,14,0,0,0,0
+sergio-albea-kql-queries,19.0,2026-04-28,macOS,5,11,0,0,0,0
+sergio-albea-kql-queries,20.0,2026-11-05,Identity Provider,1,1,0,,,
+sergio-albea-kql-queries,20.0,2026-11-05,Office Suite,1,1,0,,,
+sergio-albea-kql-queries,20.0,2026-11-05,PRE,0,1,0,,,
+sergio-albea-kql-queries,20.0,2026-11-05,SaaS,1,8,0,,,
+sergio-albea-kql-queries,20.0,2026-11-05,Windows,5,4,0,,,
+sigmahq-sigma,19.0,2026-04-28,Containers,36,1,1,1,1,1
+sigmahq-sigma,19.0,2026-04-28,ESXi,88,3,3,3,3,3
+sigmahq-sigma,19.0,2026-04-28,IaaS,65,4,3,3,3,3
+sigmahq-sigma,19.0,2026-04-28,Identity Provider,40,1,1,1,1,1
+sigmahq-sigma,19.0,2026-04-28,Linux,226,12,6,6,6,6
+sigmahq-sigma,19.0,2026-04-28,Network Devices,64,4,4,3,4,4
+sigmahq-sigma,19.0,2026-04-28,Office Suite,50,4,1,1,1,1
+sigmahq-sigma,19.0,2026-04-28,PRE,22,4,0,0,0,0
+sigmahq-sigma,19.0,2026-04-28,SaaS,44,4,1,1,1,1
+sigmahq-sigma,19.0,2026-04-28,Windows,324,14,7,7,7,7
+sigmahq-sigma,19.0,2026-04-28,macOS,227,11,5,5,5,5
+sigmahq-sigma,20.0,2026-11-05,Identity Provider,40,1,0,,,
+sigmahq-sigma,20.0,2026-11-05,Office Suite,50,1,0,,,
+sigmahq-sigma,20.0,2026-11-05,PRE,22,1,0,,,
+sigmahq-sigma,20.0,2026-11-05,SaaS,44,8,0,,,
+sigmahq-sigma,20.0,2026-11-05,Windows,325,4,0,,,
+slimkql-detections-ai,19.0,2026-04-28,Containers,0,1,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,Linux,0,12,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,PRE,0,4,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,Windows,0,14,0,0,0,0
+slimkql-detections-ai,19.0,2026-04-28,macOS,0,11,0,0,0,0
+slimkql-detections-ai,20.0,2026-11-05,Identity Provider,0,1,0,,,
+slimkql-detections-ai,20.0,2026-11-05,Office Suite,0,1,0,,,
+slimkql-detections-ai,20.0,2026-11-05,PRE,0,1,0,,,
+slimkql-detections-ai,20.0,2026-11-05,SaaS,0,8,0,,,
+slimkql-detections-ai,20.0,2026-11-05,Windows,0,4,0,,,
+slimkql-hunting-queries,19.0,2026-04-28,Containers,27,1,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,ESXi,49,3,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,IaaS,38,4,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,Identity Provider,24,1,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,Linux,95,12,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,Network Devices,41,4,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,Office Suite,32,4,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,PRE,14,4,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,SaaS,26,4,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,Windows,114,14,0,0,0,0
+slimkql-hunting-queries,19.0,2026-04-28,macOS,95,11,0,0,0,0
+slimkql-hunting-queries,20.0,2026-11-05,Identity Provider,24,1,0,,,
+slimkql-hunting-queries,20.0,2026-11-05,Office Suite,32,1,0,,,
+slimkql-hunting-queries,20.0,2026-11-05,PRE,14,1,0,,,
+slimkql-hunting-queries,20.0,2026-11-05,SaaS,26,8,0,,,
+slimkql-hunting-queries,20.0,2026-11-05,Windows,114,4,0,,,
+sophos-rapidresponse-osquery,19.0,2026-04-28,Containers,5,1,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,ESXi,9,3,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,IaaS,4,4,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,Identity Provider,4,1,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,Linux,16,12,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,Network Devices,6,4,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,Office Suite,6,4,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,PRE,0,4,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,SaaS,4,4,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,Windows,18,14,0,0,0,0
+sophos-rapidresponse-osquery,19.0,2026-04-28,macOS,15,11,0,0,0,0
+sophos-rapidresponse-osquery,20.0,2026-11-05,Identity Provider,4,1,0,,,
+sophos-rapidresponse-osquery,20.0,2026-11-05,Office Suite,6,1,0,,,
+sophos-rapidresponse-osquery,20.0,2026-11-05,PRE,0,1,0,,,
+sophos-rapidresponse-osquery,20.0,2026-11-05,SaaS,4,8,0,,,
+sophos-rapidresponse-osquery,20.0,2026-11-05,Windows,18,4,0,,,
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,Containers,0,1,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,Linux,0,12,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,PRE,0,4,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,Windows,0,14,0,0,0,0
+spectrum-sec-delta-tradecraft,19.0,2026-04-28,macOS,0,11,0,0,0,0
+spectrum-sec-delta-tradecraft,20.0,2026-11-05,Identity Provider,0,1,0,,,
+spectrum-sec-delta-tradecraft,20.0,2026-11-05,Office Suite,0,1,0,,,
+spectrum-sec-delta-tradecraft,20.0,2026-11-05,PRE,0,1,0,,,
+spectrum-sec-delta-tradecraft,20.0,2026-11-05,SaaS,0,8,0,,,
+spectrum-sec-delta-tradecraft,20.0,2026-11-05,Windows,0,4,0,,,
+splunk-security-content,19.0,2026-04-28,Containers,35,1,1,1,1,1
+splunk-security-content,19.0,2026-04-28,ESXi,85,3,3,3,3,3
+splunk-security-content,19.0,2026-04-28,IaaS,66,4,3,3,3,3
+splunk-security-content,19.0,2026-04-28,Identity Provider,39,1,1,1,1,1
+splunk-security-content,19.0,2026-04-28,Linux,190,12,5,5,5,5
+splunk-security-content,19.0,2026-04-28,Network Devices,68,4,3,3,3,3
+splunk-security-content,19.0,2026-04-28,Office Suite,51,4,1,1,1,1
+splunk-security-content,19.0,2026-04-28,PRE,21,4,0,0,0,0
+splunk-security-content,19.0,2026-04-28,SaaS,42,4,1,1,1,1
+splunk-security-content,19.0,2026-04-28,Windows,270,14,7,7,7,7
+splunk-security-content,19.0,2026-04-28,macOS,185,11,4,4,4,4
+splunk-security-content,20.0,2026-11-05,Identity Provider,39,1,0,,,
+splunk-security-content,20.0,2026-11-05,Office Suite,51,1,0,,,
+splunk-security-content,20.0,2026-11-05,PRE,21,1,0,,,
+splunk-security-content,20.0,2026-11-05,SaaS,42,8,0,,,
+splunk-security-content,20.0,2026-11-05,Windows,271,4,0,,,
+sublime-security-rules,19.0,2026-04-28,Containers,0,1,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,Linux,0,12,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,Windows,0,14,0,0,0,0
+sublime-security-rules,19.0,2026-04-28,macOS,0,11,0,0,0,0
+sublime-security-rules,20.0,2026-11-05,Identity Provider,0,1,0,,,
+sublime-security-rules,20.0,2026-11-05,Office Suite,0,1,0,,,
+sublime-security-rules,20.0,2026-11-05,PRE,0,1,0,,,
+sublime-security-rules,20.0,2026-11-05,SaaS,0,8,0,,,
+sublime-security-rules,20.0,2026-11-05,Windows,0,4,0,,,
+sumologic-cloud-siem-catalog,19.0,2026-04-28,Containers,41,1,1,1,1,1
+sumologic-cloud-siem-catalog,19.0,2026-04-28,ESXi,91,3,3,3,3,3
+sumologic-cloud-siem-catalog,19.0,2026-04-28,IaaS,73,4,3,3,3,3
+sumologic-cloud-siem-catalog,19.0,2026-04-28,Identity Provider,39,1,1,1,1,1
+sumologic-cloud-siem-catalog,19.0,2026-04-28,Linux,204,12,3,3,3,3
+sumologic-cloud-siem-catalog,19.0,2026-04-28,Network Devices,69,4,3,3,3,3
+sumologic-cloud-siem-catalog,19.0,2026-04-28,Office Suite,59,4,1,1,1,1
+sumologic-cloud-siem-catalog,19.0,2026-04-28,PRE,23,4,0,0,0,0
+sumologic-cloud-siem-catalog,19.0,2026-04-28,SaaS,48,4,1,1,1,1
+sumologic-cloud-siem-catalog,19.0,2026-04-28,Windows,294,14,5,5,5,5
+sumologic-cloud-siem-catalog,19.0,2026-04-28,macOS,211,11,3,3,3,3
+sumologic-cloud-siem-catalog,20.0,2026-11-05,Identity Provider,39,1,0,,,
+sumologic-cloud-siem-catalog,20.0,2026-11-05,Office Suite,59,1,0,,,
+sumologic-cloud-siem-catalog,20.0,2026-11-05,PRE,23,1,0,,,
+sumologic-cloud-siem-catalog,20.0,2026-11-05,SaaS,48,8,0,,,
+sumologic-cloud-siem-catalog,20.0,2026-11-05,Windows,295,4,0,,,
+t4d-phishingkit-yara,19.0,2026-04-28,Containers,0,1,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,Linux,0,12,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,PRE,0,4,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,Windows,0,14,0,0,0,0
+t4d-phishingkit-yara,19.0,2026-04-28,macOS,0,11,0,0,0,0
+t4d-phishingkit-yara,20.0,2026-11-05,Identity Provider,0,1,0,,,
+t4d-phishingkit-yara,20.0,2026-11-05,Office Suite,0,1,0,,,
+t4d-phishingkit-yara,20.0,2026-11-05,PRE,0,1,0,,,
+t4d-phishingkit-yara,20.0,2026-11-05,SaaS,0,8,0,,,
+t4d-phishingkit-yara,20.0,2026-11-05,Windows,0,4,0,,,
+tsale-sigma-rules,19.0,2026-04-28,Containers,5,1,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,ESXi,6,3,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,IaaS,6,4,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,Identity Provider,2,1,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,Linux,18,12,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,Network Devices,4,4,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,Office Suite,2,4,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,PRE,0,4,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,SaaS,2,4,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,Windows,28,14,0,0,0,0
+tsale-sigma-rules,19.0,2026-04-28,macOS,18,11,0,0,0,0
+tsale-sigma-rules,20.0,2026-11-05,Identity Provider,2,1,0,,,
+tsale-sigma-rules,20.0,2026-11-05,Office Suite,2,1,0,,,
+tsale-sigma-rules,20.0,2026-11-05,PRE,0,1,0,,,
+tsale-sigma-rules,20.0,2026-11-05,SaaS,2,8,0,,,
+tsale-sigma-rules,20.0,2026-11-05,Windows,28,4,0,,,
+wazuh-ruleset,19.0,2026-04-28,Containers,23,1,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,ESXi,51,3,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,IaaS,41,4,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,Identity Provider,21,1,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,Linux,108,12,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,Network Devices,36,4,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,Office Suite,31,4,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,PRE,9,4,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,SaaS,26,4,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,Windows,140,14,0,0,0,0
+wazuh-ruleset,19.0,2026-04-28,macOS,107,11,0,0,0,0
+wazuh-ruleset,20.0,2026-11-05,Identity Provider,21,1,0,,,
+wazuh-ruleset,20.0,2026-11-05,Office Suite,31,1,0,,,
+wazuh-ruleset,20.0,2026-11-05,PRE,9,1,0,,,
+wazuh-ruleset,20.0,2026-11-05,SaaS,26,8,0,,,
+wazuh-ruleset,20.0,2026-11-05,Windows,141,4,0,,,
+zcyf3r-cortex-xql,19.0,2026-04-28,Containers,0,1,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,ESXi,0,3,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,IaaS,0,4,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,Identity Provider,0,1,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,Linux,0,12,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,Network Devices,0,4,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,Office Suite,0,4,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,PRE,0,4,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,SaaS,0,4,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,Windows,0,14,0,0,0,0
+zcyf3r-cortex-xql,19.0,2026-04-28,macOS,0,11,0,0,0,0
+zcyf3r-cortex-xql,20.0,2026-11-05,Identity Provider,0,1,0,,,
+zcyf3r-cortex-xql,20.0,2026-11-05,Office Suite,0,1,0,,,
+zcyf3r-cortex-xql,20.0,2026-11-05,PRE,0,1,0,,,
+zcyf3r-cortex-xql,20.0,2026-11-05,SaaS,0,8,0,,,
+zcyf3r-cortex-xql,20.0,2026-11-05,Windows,0,4,0,,,

@@ -1,0 +1,50 @@
+# What data a rule reads: each declared input value is mapped to one platform family (chapter 4,
+# table rule_inputs; scripts/inputs.py). First matching entry wins; `pattern` is a case-insensitive
+# regular expression searched in the value; `kinds` limits an entry to input kinds:
+#   logsource       Sigma logsource, "product/category" or "product/service" (product may be empty)
+#   integration     Elastic metadata.integration
+#   os              Elastic protections rule.os_list; platform fields (Chronicle, osquery, ...)
+#   data_source     Splunk data_source; Chronicle meta.data_source / meta.log_source
+#   table           KQL table: Sentinel requiredDataConnectors.dataTypes and tables read by KQL blocks
+#   connector       Sentinel connectorId (only when the connector lists no dataTypes)
+#   log_type        Panther LogTypes / ResourceTypes
+#   category        Anvilogic data_category, GCP sources, byteray log_sources
+#   implied         no declaration; the format fixes the input (see `implied`)
+# A value matching nothing is family `other` (listed in the review below the tables).
+
+implied:
+  sublime-mql: email
+  fibratus: windows
+  snort: network
+  suricata: network
+
+families:
+  # --- AI services (before the clouds: "gcp_vertexai", "azure_ai_foundry", "AWS Bedrock") ---
+  - {family: ai_services, pattern: "openai|anthropic|vertexai|ai_foundry|bedrock|chatgpt|copilot|gemini|llm|security_ai"}
+  # --- containers ---
+  - {family: kubernetes, pattern: "kubernetes|\\beks\\b|eks\\.audit|\\bk8s\\b|\\baks\\b|\\bgke\\b|cloud_defend|\\bcontainer\\b|container_?log|containerinventory|containerinstance|containerservice|docker"}
+  # --- operating systems ---
+  - {family: windows, pattern: "^windows|windows/|\\bwindows\\b|sysmon(?! for linux)|powershell|\\bwinlog|wineventlog|registry|securityevent|windowsevent|windowsforwarded|^event$|\\bad_|active directory|wmi"}
+  - {family: linux, pattern: "linux|auditd|^syslog|sysmon for linux|journald|\\bunix\\b"}
+  - {family: macos, pattern: "macos|\\bosx\\b|mac os|unified_log|jamf"}
+  # --- endpoint telemetry where the OS is not stated (EDR sensors, Defender device tables) ---
+  - {family: endpoint, pattern: "^device|^system$|endpoint|edr\\b|edr logs|crowdstrike|sentinel_one|sentinelone|carbon_?black|/antivirus|cortex|osquery|process command-line|process use of network|file monitoring|processrollup|m365_defender|defender for endpoint|deviceevents"}
+  # --- identity ---
+  - {family: identity, pattern: "signin|sign-in|aadsignin|aadnoninteractive|azureactivedirectory|entra|identity|^auditlogs$|okta|auth0|onelogin|\\bduo\\b|pingone|ping identity|cyberark|microsoft ad|azure ad|authentication|login audit|ldap|kerberos|behavioranalytics|bloodhound|^bhe|aadprovisioning|authomize|senserva|delinea|^pad$"}
+  # --- Microsoft 365 and Google Workspace ---
+  - {family: m365, pattern: "office ?365|\\bo365\\b|m365|officeactivity|cloudappevents|sharepoint|onedrive|exchange|teams|microsoft365|microsoft graph|dataverse|powerplatform|intune|ms graph"}
+  - {family: saas, pattern: "gsuite|google_workspace|google workspace|workspace admin|workspace activity|gws|gworkspace|\\bsap\\b|^sap|pathlock|bitbucket|zendesk|github|gitlab|slack|notion|asana|^box|databricks|snowflake|salesforce|zoom|atlassian|confluence|jira|dropbox|1password|teleport|wiz|tailscale|cloudflare|zscaler"}
+  # --- clouds ---
+  - {family: aws, pattern: "\\baws\\b|^aws|amazon|cloudtrail|guardduty"}
+  - {family: azure, pattern: "azure|azureactivity|azurediagnostics|monitoractivity|keyvault|resourcecontainers"}
+  - {family: gcp, pattern: "\\bgcp\\b|^gcp|google cloud|google scc|cloud ids|cloud dns|http\\(s\\) lb|audit logs - |gcp audit"}
+  # --- email, network, web ---
+  - {family: email, pattern: "^email|email|mail|proofpoint|mimecast|urlclick|^message"}
+  - {family: network, pattern: "network|firewall|fortinet|fortigate|palo ?alto|pan-os|checkpoint|cisco|zeek|bro\\b|suricata|snort|dns|proxy|netflow|flow data|commonsecurity|\\bcef|vpn|router|switch|ids\\b|nids|squid|netskope|bitglass|panw|corelight|vmconnection|vectra|ubiquiti"}
+  - {family: web, pattern: "webserver|web application|apache|nginx|\\biis\\b|\\bwaf\\b|w3c|httpd|tomcat|application logs|appservice|application ?insights|api monitoring|^appdependencies|^apprequests|imperva|weblogic"}
+  # --- virtualization hosts ---
+  - {family: virtualization, pattern: "vsphere|esxi|vmware|vcenter|hyper-v"}
+  # --- alerts raised by other security products (rules that correlate or escalate alerts) ---
+  - {family: alerts, pattern: "^securityalert|^securityincident|incidents_cl$|^alert|alerts_cl$|alerts$"}
+  # --- threat intelligence feeds ---
+  - {family: threat_intel, pattern: "threatintel|threat intelligence|taxii|indicator"}

@@ -1,0 +1,94 @@
+version,released,prev_version,kind,id,name,domain,detail
+19.0,2026-04-28,18.1,new_technique,T0843.001,Download All,ics,
+19.0,2026-04-28,18.1,new_technique,T0843.002,Online Edit,ics,
+19.0,2026-04-28,18.1,new_technique,T0843.003,Program Append,ics,
+19.0,2026-04-28,18.1,new_technique,T0846.001,Port Scan,ics,
+19.0,2026-04-28,18.1,new_technique,T0846.002,Broadcast Discovery,ics,
+19.0,2026-04-28,18.1,new_technique,T0846.003,Multicast Discovery,ics,
+19.0,2026-04-28,18.1,new_technique,T0873.001,Siemens Project File Format,ics,
+19.0,2026-04-28,18.1,new_technique,T1027.018,Invisible Unicode,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1682,Query Public AI Services,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1683,Generate Content,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1683.001,Written Content,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1683.002,Audio-Visual Content,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1684,Social Engineering,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1684.001,Impersonation,enterprise,replaces T1656
+19.0,2026-04-28,18.1,new_technique,T1684.002,Email Spoofing,enterprise,replaces T1672
+19.0,2026-04-28,18.1,new_technique,T1685,Disable or Modify Tools,enterprise,replaces T1562 T1562.001 T1562.006
+19.0,2026-04-28,18.1,new_technique,T1685.001,Disable or Modify Windows Event Log,enterprise,replaces T1562.002
+19.0,2026-04-28,18.1,new_technique,T1685.002,Disable or Modify Cloud Log,enterprise,replaces T1562.008
+19.0,2026-04-28,18.1,new_technique,T1685.003,Modify or Spoof Tool UI,enterprise,replaces T1562.011
+19.0,2026-04-28,18.1,new_technique,T1685.004,Disable or Modify Linux Audit System Log,enterprise,replaces T1562.012
+19.0,2026-04-28,18.1,new_technique,T1685.005,Clear Windows Event Logs,enterprise,replaces T1070.001
+19.0,2026-04-28,18.1,new_technique,T1685.006,Clear Linux or Mac System Logs,enterprise,replaces T1070.002
+19.0,2026-04-28,18.1,new_technique,T1686,Disable or Modify System Firewall,enterprise,replaces T1562.004
+19.0,2026-04-28,18.1,new_technique,T1686.001,Cloud Firewall,enterprise,replaces T1562.007
+19.0,2026-04-28,18.1,new_technique,T1686.002,Network Device Firewall,enterprise,replaces T1562.013
+19.0,2026-04-28,18.1,new_technique,T1686.003,Windows Host Firewall,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1687,Exploitation for Defense Impairment,enterprise,
+19.0,2026-04-28,18.1,new_technique,T1688,Safe Mode Boot,enterprise,replaces T1562.009
+19.0,2026-04-28,18.1,new_technique,T1689,Downgrade Attack,enterprise,replaces T1562.010
+19.0,2026-04-28,18.1,new_technique,T1690,Prevent Command History Logging,enterprise,replaces T1562.003
+19.0,2026-04-28,18.1,new_technique,T1691,Block Operational Technology Message,ics,
+19.0,2026-04-28,18.1,new_technique,T1691.001,Command Message,ics,replaces T0803
+19.0,2026-04-28,18.1,new_technique,T1691.002,Reporting Message,ics,replaces T0804
+19.0,2026-04-28,18.1,new_technique,T1692,Unauthorized Message,ics,
+19.0,2026-04-28,18.1,new_technique,T1692.001,Command Message,ics,replaces T0855
+19.0,2026-04-28,18.1,new_technique,T1692.002,Reporting Message,ics,replaces T0856
+19.0,2026-04-28,18.1,new_technique,T1693,Modify Firmware,ics,
+19.0,2026-04-28,18.1,new_technique,T1693.001,System Firmware,ics,replaces T0857
+19.0,2026-04-28,18.1,new_technique,T1693.002,Module Firmware,ics,replaces T0839
+19.0,2026-04-28,18.1,new_technique,T1694,Insecure Credentials,ics,
+19.0,2026-04-28,18.1,new_technique,T1694.001,Default Credentials,ics,replaces T0812
+19.0,2026-04-28,18.1,new_technique,T1694.002,Hardcoded Credentials,ics,replaces T0891
+19.0,2026-04-28,18.1,new_technique,T1695,Block Communications,ics,
+19.0,2026-04-28,18.1,new_technique,T1695.001,Serial COM,ics,replaces T0805
+19.0,2026-04-28,18.1,new_technique,T1695.002,Ethernet,ics,
+19.0,2026-04-28,18.1,new_technique,T1695.003,Wi-Fi,ics,
+19.0,2026-04-28,18.1,renamed_tactic,TA0005,Stealth,any,defense-evasion
+19.0,2026-04-28,18.1,retired_technique,T0803,Block Command Message,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0804,Block Reporting Message,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0805,Block Serial COM,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0812,Default Credentials,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0839,Module Firmware,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0855,Unauthorized Command Message,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0856,Spoof Reporting Message,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0857,System Firmware,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T0891,Hardcoded Credentials,ics,revoked
+19.0,2026-04-28,18.1,retired_technique,T1070.001,Clear Windows Event Logs,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1070.002,Clear Linux or Mac System Logs,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562,Impair Defenses,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.001,Disable or Modify Tools,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.002,Disable Windows Event Logging,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.003,Impair Command History Logging,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.004,Disable or Modify System Firewall,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.006,Indicator Blocking,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.007,Disable or Modify Cloud Firewall,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.008,Disable or Modify Cloud Logs,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.009,Safe Mode Boot,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.010,Downgrade Attack,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.011,Spoof Security Alerting,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.012,Disable or Modify Linux Audit System,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1562.013,Disable or Modify Network Device Firewall,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1656,Impersonation,enterprise,revoked
+19.0,2026-04-28,18.1,retired_technique,T1672,Email Spoofing,enterprise,revoked
+20.0,2026-11-05,19.2,new_technique,T0869.001,DNS,ics,
+20.0,2026-11-05,19.2,new_technique,T0869.002,Publish/Subscribe Protocols,ics,
+20.0,2026-11-05,19.2,new_technique,T1608.007,AI Result Poisoning,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1685.007,Impair Autonomous Defenses,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1696,Anti-Automation Evasion,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1696.001,Automate CAPTCHA Completion,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1696.002,Avoid CAPTCHA,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1697,Steal Application Specific Passwords,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1698,Indirect Prompt Injection,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1699,Direct Prompt Injection,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1700,AI-Enabled Exfiltration,enterprise,
+20.0,2026-11-05,19.2,new_technique,T1701,Command and Scripting Interpreter,ics,
+20.0,2026-11-05,19.2,new_technique,T1701.001,PowerShell,ics,
+20.0,2026-11-05,19.2,new_technique,T1701.002,Windows Command Shell,ics,
+20.0,2026-11-05,19.2,new_technique,T1701.003,Unix Shell,ics,
+20.0,2026-11-05,19.2,new_technique,T1701.004,Visual Basic,ics,
+20.0,2026-11-05,19.2,new_technique,T1701.005,Python,ics,
+20.0,2026-11-05,19.2,new_technique,T1701.006,JavaScript,ics,
+20.0,2026-11-05,19.2,retired_technique,T0807,Command-Line Interface,ics,deprecated
+20.0,2026-11-05,19.2,retired_technique,T0853,Scripting,ics,deprecated

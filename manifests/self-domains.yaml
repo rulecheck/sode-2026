@@ -1,0 +1,22 @@
+# Publishing domains of the organisation behind each repository (chapter 8, self-citation). A citation
+# from a repository to one of its own domains (or a subdomain) is a self-citation. Reviewed by hand;
+# individual repositories are not mapped (their blogs are unknown), so self-citation is a lower bound.
+self_domains:
+  elastic-detection-rules: [elastic.co, ela.st]
+  elastic-protections-artifacts: [elastic.co, ela.st]
+  splunk-security-content: [splunk.com]
+  azure-sentinel: [microsoft.com, aka.ms]
+  sublime-security-rules: [sublime.security]
+  panther-analysis: [panther.com]
+  chronicle-detection-rules: [google.com, chronicle.security, mandiant.com]
+  sigmahq-sigma: [sigmahq.io]
+  magicsword-loldrivers: [loldrivers.io, magicsword.io]
+  magicsword-lolrmm: [lolrmm.io, magicsword.io]
+  wazuh-ruleset: [wazuh.com]
+  falcosecurity-rules: [falco.org]
+  neo23x0-signature-base: [nextron-systems.com]
+  hayabusa-rules: [yamato-security.com]
+  auth0-customer-detections: [auth0.com, okta.com]
+  byteray-query-hub: [byteray.co.uk]
+  rabbitstack-fibratus: [fibratus.io]
+  kevoreilly-capev2: [capesandbox.com]

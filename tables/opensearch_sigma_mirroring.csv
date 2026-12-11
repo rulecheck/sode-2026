@@ -1,0 +1,7 @@
+repo,upstream_repo,live_rules,matched_by_uuid,matched_by_related_uuid,matched_by_logic_hash,matched_either,overlap_pct
+opensearch-security-analytics,sigmahq-sigma,2326,2127,0,813,2133,91.7
+hayabusa-rules,sigmahq-sigma,4732,1,4521,1,4522,95.6
+tsale-sigma-rules,sigmahq-sigma,52,29,0,0,29,55.8
+mdecrevoisier-sigma,sigmahq-sigma,346,0,0,6,6,1.7
+magicsword-loldrivers,sigmahq-sigma,6643,0,0,0,0,0.0
+magicsword-lolrmm,sigmahq-sigma,705,0,0,0,0,0.0

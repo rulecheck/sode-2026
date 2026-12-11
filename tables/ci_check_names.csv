@@ -1,0 +1,506 @@
+repo,category,check_name,prs_ran,failures
+agent-threat-rules,build,CI/ci,260,26
+agent-threat-rules,build,Enforce-lane evidence gate/Auto-block lane needs evidence,50,1
+agent-threat-rules,build,Deploy Website/deploy,12,1
+agent-threat-rules,build,Workflow lint/Workflows must be loadable,4,0
+agent-threat-rules,process,Reconcile Rule Count Stats/reconcile,12,0
+agent-threat-rules,rule_test,Maturity FP gate/Promoted rules must be FP-clean,156,24
+agent-threat-rules,rule_test,Rule status gate/New rules must not be inert,108,1
+agent-threat-rules,rule_test,Response Action Eligibility/Response actions must be earned,84,2
+agent-threat-rules,rule_test,Corpus visibility gate/A rule the corpus cannot see has not been measured,82,2
+agent-threat-rules,rule_test,Response Action Eligibility/Open or update the evidence refresh PR,0,0
+agent-threat-rules,rule_test,Response Action Eligibility/Re-measure and diff the evidence,0,0
+agent-threat-rules,security,ATR Security Scan/atr-scan,272,0
+agent-threat-rules,security,GitHub Advanced Security/ATR,269,0
+agent-threat-rules,security,no-private-leak/no-private-leak,199,0
+agent-threat-rules,security,ReDoS Gate/redos,74,0
+agent-threat-rules,validation,Validate ATR Rules/Validate Rules & Build,260,22
+agent-threat-rules,validation,Rule Quality Gate/ATR Rule Quality,259,42
+agent-threat-rules,validation,RE2 portability/Rule regexes must stay RE2 portable,116,1
+agent-threat-rules,validation,Rule latency/Rule regex cost must stay in proportion,110,0
+agent-threat-rules,validation,Rule IDs must be claimed once/A rule id may be claimed by one branch,52,0
+agent-threat-rules,validation,Rule Quality Gate/Rule regexes must not rely on letter case,49,0
+agent-threat-rules,validation,ATD — Validate enumeration/validate,3,0
+atomic-red-team,process,gitStream.cm/gitstream/estimated_time_to_review,111,0
+atomic-red-team,process,gitStream.cm/gitStream.cm,109,0
+atomic-red-team,validation,validate-atomics/upload,86,1
+atomic-red-team,validation,validate-atomics/validate-atomics,86,1
+atomic-red-team,validation,validate-python-file-changes/validate-python-file-changes,1,0
+atomic-red-team,validation,validate-terraform/validate-terraform,1,0
+auth0-customer-detections,build,Test/test,1,0
+auth0-customer-detections,security,check_run/semgrep-cloud-platform/scan,1,0
+auth0-customer-detections,validation,Test/lint,1,0
+azure-security-copilot,process,Microsoft GitHub Policy Service/license/cla,5,0
+azure-sentinel,build,Data Connector Validations/DataConnectorValidations,421,5
+azure-sentinel,build,Documents Broken Link Validation/DocumentsLinkValidation,421,1
+azure-sentinel,build,Logo Validation/logoValidator,421,1
+azure-sentinel,build,Playbook Validations/PlaybooksValidations,421,1
+azure-sentinel,build,Solution Validations/SolutionValidations,421,4
+azure-sentinel,build,Workbook Metadata Validations/WorkbooksValidations,421,2
+azure-sentinel,build,Workbook Template Validations/WorkbooksTemplateValidations,421,3
+azure-sentinel,build,Sample Data Validation/sampleDataValidator,420,1
+azure-sentinel,build,Arm-ttk Validations/run-arm-ttk,205,4
+azure-sentinel,build,Run ASIM ingestion validation unit tests/ASIM ingestion validation unit tests,115,0
+azure-sentinel,build,Arm-ttk Validations/identify-changes,79,0
+azure-sentinel,build,Validate Hyperlinks in PR/validate-pr-links,67,0
+azure-sentinel,build,Validate Parameter Fields Type/validate-field-types,59,1
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Azure Web Application Firewall,4,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Entra ID,4,0
+azure-sentinel,build,Run ASIM query-time parser validation/Security approval gate for fork PRs,4,3
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Azure Activity,3,5
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Syslog,3,5
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Box,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Business Email Compromise - Financial Fraud,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Cloud Identity Threat Protection Essentials,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Dev 0270 Detection and Hunting,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Endpoint Threat Protection Essentials,2,2
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - GitLab,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Business Applications,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Defender XDR,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Network Session Essentials,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Network Threat Protection Essentials,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Pure Storage,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - QCryptonPQCScanner,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - RubrikSecurityCloud,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SAP BTP,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - WhoisFreaks,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Windows Security Events,2,2
+azure-sentinel,build,Run ASIM query-time parser validation/Run ASim Parser Filtering tests,2,1
+azure-sentinel,build,Run ASIM query-time parser validation/Run ASim Sample Data Ingestion,2,0
+azure-sentinel,build,Run ASIM query-time parser validation/Run ASim Schema and Data tests,2,0
+azure-sentinel,build,Run ASIM query-time parser validation/Run ASim Template Validation tests,2,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AWS CloudFront,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AWS Security Hub,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AWS_AccessLogs,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AmIBeingPwned,1,1
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Amazon Web Services,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Apache Log4j Vulnerability Detection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - ApacheHTTPServer,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AtlassianJiraAudit,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Auth0,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Azure DDoS Protection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Azure Firewall,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Azure Key Vault,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Azure SQL Database solution for sentinel,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AzureDevOpsAuditing,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - AzureSecurityBenchmark,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Censys Supplier Risk,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Cisco ISE,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Cisco Secure Endpoint,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CiscoASA,1,2
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CiscoMeraki,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CiscoSEG,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CiscoUmbrella,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CiscoWSA,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Claroty,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Claroty xDome CCF,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Common Event Format,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - ContinuousDiagnostics&Mitigation,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CrowdStrike Falcon Endpoint Protection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CyberArkEPM,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - CybersecurityMaturityModelCertification(CMMC)2.0,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Cyble Vision,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - DNS Essentials,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - DORA Compliance,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - DecTrax,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Digital Guardian Data Loss Prevention,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - EatonForeseer,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Filewall for Microsoft 365,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Fortinet FortiGate Next-Generation Firewall connector for Microsoft Sentinel,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Fortinet FortiNDR Cloud,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Fortinet FortiWeb Cloud WAF-as-a-Service connector for Microsoft Sentinel,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - GDPR Compliance & Data Security,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - GitHub,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Global Secure Access,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Google Cloud Platform Audit Logs,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Google Cloud Platform Security Command Center,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - GoogleCloudPlatformDNS,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - GoogleCloudPlatformIAM,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - GoogleWorkspaceReports,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Group-IB,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - HIPAA Compliance,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - HoneyForge,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - HoneyLabs,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - IONIX,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Infoblox NIOS,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - IoTOTThreatMonitoringwithDefenderforIoT,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - KELABrandControl,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - KELAIdentityGuard,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - KELAMonitor,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Legacy IOC based Threat Protection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - MailGuard 365,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Malanta Pre-Attack Intelligence & Prevention,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Malware Protection Essentials,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - MaturityModelForEventLogManagementM2131,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft 365,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Defender Threat Intelligence,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Defender for Cloud Apps,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Exchange Security - Exchange On-Premises,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Exchange Security - Exchange Online,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft PowerBI,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Microsoft Purview,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - MicrosoftPurviewInsiderRiskManagement,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Multi Cloud Attack Coverage Essentials - Resource Abuse,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - NGINX HTTP Server,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - NISTSP80053,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - NetcraftIntegrationGateway,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Okta Single Sign-On,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Oracle Cloud Infrastructure,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - OracleDatabaseAudit,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - OracleWebLogicServer,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - PCI DSS Compliance,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - PaloAlto-PAN-OS,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - PaloAltoCDL,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - PingFederate,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - PolySwarm,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Prancer PenSuiteAI Integration,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Privara Unmask,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Proofpoint On demand(POD) Email Security,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Pulse Connect Secure,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - PulumiCloudAuditLogs,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - QCryptonPQCEngine,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - QCryptonPQCProxy,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - QCryptonPQCScannerAgent,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - QCryptonPQCVPNOverlay,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - QualysVM,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - RedRays SAP Security Findings,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SAP,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SOC Handbook,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SOC-Process-Framework,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Salesforce Service Cloud,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Samsung Knox Asset Intelligence,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SecurityThreatEssentialSolution,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SentinelOne,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SentinelSOARessentials,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Servicenow,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Shodan,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Silverfort,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SlackAudit,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Snowflake,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SonicWall Cloud Secure Edge,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Sophos Endpoint Protection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Sophos XG Firewall,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Symantec Endpoint Protection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Symantec VIP,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - SymantecProxySG,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Threat Intelligence,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - ThreatAnalysis&Response,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Trend Micro Apex One,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Trend Micro Cloud App Security,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - UEBA Essentials,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Ubiquiti UniFi,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - VMWareESXi,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - VMware Carbon Black Cloud,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - VMware vCenter,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Web Session Essentials,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Web Shells Threat Protection,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - WhoisXML API,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Windows Firewall,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Windows Forwarded Events,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Windows Server DNS,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - XposedOrNot,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - ZeroTrust,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Zinc Open Source,1,0
+azure-sentinel,build,Arm-ttk Validations/ARM-TTK - Zscaler Private Access,1,0
+azure-sentinel,process,Microsoft GitHub Policy Service/license/cla,483,0
+azure-sentinel,process,Pull Request Labeler/solutionNameDetails / Generate output - Solution Name,65,0
+azure-sentinel,process,run script on changing detections/checkCommentAlreadyExist,65,0
+azure-sentinel,process,Pull Request Labeler/solutionPublisherDetail / Generate output,64,0
+azure-sentinel,process,Add Comment on Packaged PR on Merge/if_merged,54,0
+azure-sentinel,process,Check For PR Content And Add Label/solutionNameDetails / Generate output - Solution Name,34,0
+azure-sentinel,process,Check For PR Content And Add Label/Check PR Content And Add Label,33,0
+azure-sentinel,process,run script on changing detections/add-comment / comment,13,0
+azure-sentinel,process,Check For PR Content And Add Label/Add Label of Content Package / addLabelOnPR,9,0
+azure-sentinel,process,Check For PR Content And Add Label/Add Label of Content Package,0,0
+azure-sentinel,process,Check For PR Content And Add Label/solutionNameDetails,0,0
+azure-sentinel,process,Pull Request Labeler/Labeler,0,0
+azure-sentinel,process,Pull Request Labeler/solutionNameDetails,0,0
+azure-sentinel,process,Pull Request Labeler/solutionPublisherDetail,0,0
+azure-sentinel,process,Slash Command Dispatch/Add auto-package label,0,0
+azure-sentinel,process,Slash Command Dispatch/pull-request-status,0,0
+azure-sentinel,process,Slash Command Dispatch/slash-command-dispatch,0,0
+azure-sentinel,process,run script on changing detections/add-comment,0,0
+azure-sentinel,security,GitHub Advanced Security/CodeQL,421,0
+azure-sentinel,security,Scanning for secrets in commits/Scan_Secrets_in_commit,420,0
+azure-sentinel,security,CodeQL/Analyze,419,0
+azure-sentinel,validation,Content Validations/ContentValidations,421,0
+azure-sentinel,validation,Detection Template Schema Validations/DetectionTemplateSchemaValidation,421,14
+azure-sentinel,validation,Detection Validations/DetectionsValidations,421,4
+azure-sentinel,validation,JSON File Syntax Validation/JsonFileValidation,421,0
+azure-sentinel,validation,KQL Validations/KqlValidations,421,28
+azure-sentinel,validation,Non-Ascii Validations/NonAsciiValidations,421,0
+azure-sentinel,validation,YAML File Syntax Validation/YamlFileValidation,421,2
+azure-sentinel,validation,check that the version was updated/check-version-of-detection-was-updated,296,8
+azure-sentinel,validation,"NPF Pull Request Labeler/Label NPF Migration, Validation, Qualification, and Solution Metadata",135,0
+azure-sentinel,validation,Validate Classic App Insights/validateClassicAppInsights,67,0
+azure-sentinel,validation,Convert Kql function yaml to ARM template/kqlFuncYaml2Arm,1,0
+azure-sentinel,validation,KQL Validations/Summarize KQL Validation Failure / Summarize Workflow Error,1,1
+byteray-query-hub,validation,Validate Queries/validate-queries,4,0
+chronicle-detection-rules,process,Google CLA/cla/google,2,0
+chronicle-detection-rules,security,GitHub Actions Scan/check-changes,1,0
+chronicle-detection-rules,security,GitHub Actions Scan/zizmor-output,0,0
+chronicle-detection-rules,security,GitHub Actions Scan/zizmor-scan,0,0
+chronicle-detection-rules,security,GitHub Actions Scan/zizmor-upload,0,0
+elastic-detection-rules,build,docs-build/build / check,859,1
+elastic-detection-rules,build,docs-build/build / match,859,0
+elastic-detection-rules,build,docs-build/build / build,858,1
+elastic-detection-rules,build,docs-preview-cleanup/cleanup / destroy,822,0
+elastic-detection-rules,build,docs-build/preview / build,218,9
+elastic-detection-rules,build,docs-build/preview / check,218,0
+elastic-detection-rules,build,docs-build/preview / match,218,0
+elastic-detection-rules,build,docs-cleanup/preview / destroy,214,3
+elastic-detection-rules,build,Code checks/code-checks,35,3
+elastic-detection-rules,build,docs-build/build / vale,1,0
+elastic-detection-rules,build,docs-build/preview / vale,0,0
+elastic-detection-rules,process,backport/get-branches / list-target-branches,1074,4
+elastic-detection-rules,process,backport/commit,891,4
+elastic-detection-rules,process,Branch Version Status Checks/get-branches / list-target-branches,755,1
+elastic-detection-rules,process,Branch Version Status Checks/branch-status-checks,754,32
+elastic-detection-rules,process,status/CLA,387,1
+elastic-detection-rules,process,Release Line Caught Up/get-branches,319,0
+elastic-detection-rules,process,Release Line Caught Up/release-line-caught-up,319,1
+elastic-detection-rules,process,backport/mark-caught-up,238,9
+elastic-detection-rules,process,backport/post-pending,238,0
+elastic-detection-rules,process,docs-build/preview / comment,182,0
+elastic-detection-rules,process,Community/label,169,0
+elastic-detection-rules,process,backport/label,169,0
+elastic-detection-rules,process,Add PR Guidelines Comment/add-comment,128,110
+elastic-detection-rules,process,Version Code Check and Draft Release/label_check,74,22
+elastic-detection-rules,process,Version Code Check and Draft Release/version_check,71,3
+elastic-detection-rules,process,Version Code Check and Draft Release/tag_and_draft_release,63,6
+elastic-detection-rules,process,backport/mark-caught-up-skip,0,0
+elastic-detection-rules,process,backport/mark-caught-up-unlabeled,0,0
+elastic-detection-rules,rule_test,REACT Tests Dispatcher/Run REACT tests,613,0
+elastic-detection-rules,security,GitHub Actions Security Analysis with zizmor 🌈/Run zizmor 🌈,45,0
+elastic-detection-rules,validation,Unit Tests/build,1073,47
+elastic-detection-rules,validation,ES|QL Validation/build-and-validate,799,17
+elastic-protections-artifacts,process,status/CLA,3,0
+falcosecurity-rules,build,Rules/get-values,12,1
+falcosecurity-rules,build,Yamllint Github Actions/Yamllint,12,12
+falcosecurity-rules,build,Rules/upload-pr-info,10,0
+falcosecurity-rules,process,status/dco,10,0
+falcosecurity-rules,process,status/tide,4,0
+falcosecurity-rules,validation,Registry/validate,12,1
+falcosecurity-rules,validation,Rules/check-version,10,0
+falcosecurity-rules,validation,Rules/validate,10,0
+hayabusa-rules,build,Config alias tests/aliases,2,0
+hayabusa-rules,process,kodiakhq/kodiakhq: status,8,0
+hayabusa-rules,validation,Duplicate rule id check/duplicate-id-check,7,0
+hayabusa-rules,validation,Rule parse error check/rule-parse-error-check,7,0
+kevoreilly-capev2,build,Python package/test,8,0
+kevoreilly-capev2,build,Python tests on windows/test,8,0
+kevoreilly-capev2,build,status/docs/readthedocs.org:capev2,3,0
+kevoreilly-capev2,build,Python package/format,0,0
+kevoreilly-capev2,rule_test,VirusTotal YARA-CI/False Negatives,4,0
+kevoreilly-capev2,rule_test,VirusTotal YARA-CI/False Positives,4,0
+kevoreilly-capev2,validation,VirusTotal YARA-CI/Rules Analysis,4,0
+magicsword-loldrivers,build,Astro Website Preview/preview,8,0
+magicsword-loldrivers,build,Deploy Site/build,8,0
+magicsword-loldrivers,build,generate-svg-counter/test-counter,1,0
+magicsword-loldrivers,build,Deploy Site/deploy,0,0
+magicsword-loldrivers,build,generate-svg-counter/generate-counter,0,0
+magicsword-loldrivers,validation,Validate YAMLs/validate-yaml,12,0
+magicsword-loldrivers,validation,Validate Malicious YARA Rules/validate-malicious-yara-rules,11,0
+magicsword-loldrivers,validation,Indicator safety/indicator-safety,7,0
+magicsword-lolrmm,build,Deploy site/build,1,0
+magicsword-lolrmm,build,Deploy site/deploy,0,0
+magicsword-lolrmm,validation,Validate YAMLs/validate-yaml,14,0
+magicsword-lolrmm,validation,Validate YAMLs/yamllint,14,0
+magicsword-lolrmm,validation,Content Lint/content-lint,2,0
+neo23x0-signature-base,validation,YARA Syntax Check/Syntax Check,30,0
+neo23x0-signature-base,validation,Validate YARA Syntax/syntax-check,19,0
+neo23x0-signature-base,validation,YARA Rule ID Check/ID Check,9,0
+nuclei-templates,build,🛠 Tests/weak-matcher-checks,2582,30
+nuclei-templates,build,🛠 Tests/Signing Key Check,820,0
+nuclei-templates,process,Auto-assign on open/assign,1280,4
+nuclei-templates,process,Neo by ProjectDiscovery (dev)/Neo,556,29
+nuclei-templates,process,Delete Merged Branches/delete-branch,0,0
+nuclei-templates,security,Dependabot/.github/dependabot.yml,1,0
+nuclei-templates,validation,🛠 Tests/lint,2593,11
+nuclei-templates,validation,🛠 Tests/validate,2582,10
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 21 on macos-latest,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 21 on ubuntu-24.04,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 21 on ubuntu-24.04-arm,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 21 on windows-latest,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 25 on macos-latest,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 25 on ubuntu-24.04,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 25 on ubuntu-24.04-arm,1,0
+opensearch-security-analytics,build,Build and Test/Build and Test security-analytics with JDK 25 on windows-latest,1,0
+opensearch-security-analytics,build,Build and Test/Get-CI-Image-Tag / Get-CI-Image-Tag,1,0
+opensearch-security-analytics,build,Build and Test/Upload Coverage Report to Codecov,1,0
+opensearch-security-analytics,build,Multi-node Test Workflow/Build and test Security Analytics on linux,1,0
+opensearch-security-analytics,build,Multi-node Test Workflow/Get-CI-Image-Tag / Get-CI-Image-Tag,1,0
+opensearch-security-analytics,build,Security Test Workflow/Build and test SecurityAnalytics with security-enabled,1,0
+opensearch-security-analytics,build,Security Test Workflow/Get-CI-Image-Tag / Get-CI-Image-Tag,1,0
+opensearch-security-analytics,other,Codecov/codecov/patch,1,0
+opensearch-security-analytics,other,Codecov/codecov/project,1,1
+opensearch-security-analytics,other,License Header Checker/license-header-checker,1,0
+opensearch-security-analytics,other,Mend for GitHub.com/Mend Security Check,1,0
+opensearch-security-analytics,other,PR Review/Code-Diff-Analyzer / Code-Diff-Analyzer,1,0
+opensearch-security-analytics,other,PR Review/Code-Diff-Reviewer / Code-Diff-Reviewer,1,0
+opensearch-security-analytics,process,Backport/backport / Get-Backport-Branches,1,0
+opensearch-security-analytics,process,DCO/DCO,1,0
+opensearch-security-analytics,process,Backport/backport / Backport,0,0
+opensearch-security-analytics,process,Backport/backport / Delete-Backport-Branch,0,0
+panther-analysis,build,Generate Indexes (Internal)/generate-indexes,90,9
+panther-analysis,build,Test/Test Generate Versions Script,81,0
+panther-analysis,build,Test/Test Generate Indexes Script,19,0
+panther-analysis,build,Pre-Release Upload to GA (Internal)/Pre-Release Upload to GA,0,0
+panther-analysis,process,status/license/cla,6,0
+panther-analysis,rule_test,Test/Test,90,3
+panther-analysis,security,CodeQL/Analyze,81,0
+panther-analysis,security,GitHub Advanced Security/CodeQL,81,0
+panther-analysis,security,Cursor/Cursor Bugbot,66,0
+panther-analysis,security,Claude PR Review/claude-review,5,0
+panther-analysis,validation,Check Deprecated (Internal)/Check Removed Rules,90,6
+panther-analysis,validation,Check MITRE ATT&CK Mapping Format/Check MITRE Mappings,90,0
+panther-analysis,validation,Check Packs (Internal)/check packs,90,6
+panther-analysis,validation,Detect Invisible Characters in Changed Files/Changed Files,90,0
+panther-analysis,validation,Lint/Lint,90,5
+panther-analysis,validation,Validate/Validate,68,1
+panther-analysis,validation,Detect Invisible Characters in Changed Files/Detect Invisible Characters in Changed Files,0,0
+panther-analysis,validation,Detect Invisible Characters in Changed Files/Test Invisible Characters in Changed Files,0,0
+rabbitstack-fibratus,build,pr/build,82,0
+rabbitstack-fibratus,build,pr/lint,82,1
+rabbitstack-fibratus,build,pr/test,82,60
+rabbitstack-fibratus,security,CodeQL/Analyze,82,3
+rabbitstack-fibratus,security,GitHub Advanced Security/CodeQL,82,0
+rabbitstack-fibratus,validation,pr/validate-rules,82,0
+semgrep-detection-scripts,build,jdk-8392044 PowerShell detector (Windows)/powershell.exe on windows-latest,6,0
+semgrep-detection-scripts,build,jdk-8392044 PowerShell detector (Windows)/pwsh.exe on windows-latest,6,0
+semgrep-detection-scripts,build,jdk-8392044 bash detector (Linux)/bash on ubuntu-22.04,6,0
+semgrep-detection-scripts,build,jdk-8392044 bash detector (Linux)/bash on ubuntu-latest,6,0
+semgrep-detection-scripts,build,jdk-8392044 bash detector (Linux)/shellcheck,6,0
+semgrep-detection-scripts,build,nginx,2,0
+semgrep-detection-scripts,build,"nginx (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) bash detector/bash 3.2 on macos-latest",2,0
+semgrep-detection-scripts,build,"nginx (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) bash detector/shellcheck",2,0
+semgrep-detection-scripts,build,ruby2shell PowerShell detector (Windows)/powershell.exe on windows-latest,1,0
+semgrep-detection-scripts,build,ruby2shell PowerShell detector (Windows)/pwsh.exe on windows-latest,1,0
+semgrep-detection-scripts,build,ruby2shell bash detector (Linux)/bash 3.2 on macos-latest,1,0
+semgrep-detection-scripts,build,ruby2shell bash detector (Linux)/bash on ubuntu-22.04,1,0
+semgrep-detection-scripts,build,ruby2shell bash detector (Linux)/bash on ubuntu-latest,1,0
+semgrep-detection-scripts,build,ruby2shell bash detector (Linux)/shellcheck,1,0
+semgrep-detection-scripts,security,check_run/semgrep-cloud-platform/scan,14,0
+sigmahq-sigma,process,PR Labeler Workflow/triage,205,0
+sigmahq-sigma,process,Greet First-Time Contributors/Greet First-Time Contributors,185,4
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win10,620,12
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win11,620,11
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win11-2023,620,11
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win2022,620,11
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win2022-0-20348-azure,620,12
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win2022-domain-controller,620,11
+sigmahq-sigma,rule_test,Goodlog Tests/check-baseline-win7,620,8
+sigmahq-sigma,rule_test,Regression Tests/true-positive-tests,619,4
+sigmahq-sigma,security,Sigma Rule Tests/zizmor,78,0
+sigmahq-sigma,validation,Validate Sigma rules/sigma-rules-validator,620,18
+sigmahq-sigma,validation,Sigma Rule Tests/yamllint,619,23
+sigmahq-sigma,validation,Sigma Rule Tests/duplicate-id-check,596,0
+sigmahq-sigma,validation,Sigma Rule Tests/sigma-check,596,29
+sigmahq-sigma,validation,Sigma Rule Tests/test-sigma-legacy,596,8
+sigmahq-sigma,validation,Sigma Rule Tests/test-sigma-logsource,596,4
+spectrum-sec-delta-tradecraft,validation,validate/object validation,6,0
+splunk-security-content,build,appinspect/appinspect,279,65
+splunk-security-content,build,build response templates/build-response-templates,279,0
+splunk-security-content,build,build/build,279,7
+splunk-security-content,process,Pull Request Labeler/labeler,292,0
+splunk-security-content,rule_test,unit/unit-testing,247,36
+splunk-security-content,rule_test,integration/test / run,33,17
+splunk-security-content,rule_test,unit/test / run,33,19
+splunk-security-content,security,Dependabot/.github/dependabot.yml,1,0
+splunk-security-content,validation,YAML Validation/Validate Detection YAML Files,248,5
+sublime-security-rules,process,Auto-tag External PRs/auto-tag,681,0
+sublime-security-rules,rule_test,Rules PR CI/Rule Tests and ID Updated,1123,8
+sublime-security-rules,rule_test,Rules PR CI/MQL Mimic Tests,1111,27
+sublime-security-rules,rule_test,GitHub Actions/Rule Tests and ID Updated,495,0
+sublime-security-rules,rule_test,GitHub Actions/MQL Mimic Tests,493,11
+sublime-security-rules,rule_test,Auto-tag External PRs/Rule Tests and ID Updated,238,5
+sublime-security-rules,rule_test,Auto-tag External PRs/MQL Mimic Tests,232,7
+sublime-security-rules,rule_test,CodeQL/MQL Mimic Tests,57,0
+sublime-security-rules,rule_test,CodeQL/Rule Tests and ID Updated,57,0
+sublime-security-rules,security,Socket Security/Socket Security: Project Report,1373,0
+sublime-security-rules,security,Socket Security/Socket Security: Pull Request Alerts,1373,0
+sublime-security-rules,security,CodeQL/Analyze,94,0
+sublime-security-rules,security,GitHub Advanced Security/CodeQL,94,0
+sublime-security-rules,validation,Rules PR CI/Run Rule Validation,1423,21
+sumologic-cloud-siem-catalog,security,endorlabs/Endor Labs Automated Scan,17,0
+wazuh-ruleset,build,4.X - Code Linter - ClangFormat/style,2,0
+wazuh-ruleset,build,"4.X - Package - Build multiple Wazuh Manager Packages/Build Wazuh Manager (deb, amd64) / Build deb wazuh-manager on amd64",2,0
+wazuh-ruleset,build,"4.X - Package - Build multiple Wazuh Manager Packages/Build Wazuh Manager (deb, arm64) / Build deb wazuh-manager on arm64",2,0
+wazuh-ruleset,build,"4.X - Package - Build multiple Wazuh Manager Packages/Build Wazuh Manager (rpm, aarch64) / Build rpm wazuh-manager on aarch64",2,0
+wazuh-ruleset,build,"4.X - Package - Build multiple Wazuh Manager Packages/Build Wazuh Manager (rpm, x86_64) / Build rpm wazuh-manager on x86_64",2,0
+wazuh-ruleset,build,4.X - Package - Build multiple Wazuh Manager Packages/Select build targets,2,0
+wazuh-ruleset,build,4.X - Ruleset - Integration tests/build,2,0
+wazuh-ruleset,build,.github/workflows/4_testunit_api.yml/build,1,0
+wazuh-ruleset,build,.github/workflows/4_testunit_framework.yml/build,1,0
+wazuh-ruleset,build,.github/workflows/4_testunit_wodles.yml/build,1,0
+wazuh-ruleset,build,4.X - API - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - AWS - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Agentd on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Agentd on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Agentd on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - Analysisd - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Authd - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Enrollment on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Enrollment on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Enrollment on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - Execd on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Execd on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Execd on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - FIM on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - FIM on MacOS - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - FIM on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - FIM on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - GitHub on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - GitHub on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - GitHub on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - Indexer connector - Component tests/indexer_connector-qa,1,0
+wazuh-ruleset,build,4.X - Integratord - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Inventory Harvester - Component tests/inventory-harvester-asan,1,0
+wazuh-ruleset,build,4.X - Inventory Harvester - Component tests/inventory-harvester-modules,1,0
+wazuh-ruleset,build,4.X - Inventory Harvester - Integration tests/inventory-harvester-qa,1,0
+wazuh-ruleset,build,4.X - Inventory Harvester - Unit tests/inventory-harvester-asan,1,0
+wazuh-ruleset,build,4.X - Inventory Harvester - Unit tests/inventory-harvester-modules,1,0
+wazuh-ruleset,build,4.X - Logcollector on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Logcollector on MacOS - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Logcollector on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Logcollector on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - Logtest - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - MsGraph on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Office365 on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Office365 on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Office365 on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - RBAC (Framework) - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Remoted - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Running RTR. Module syscheck for agent/winagent targets/rtr,1,0
+wazuh-ruleset,build,4.X - Running RTR. Module syscollector and its dependencies for agent/winagent targets/rtr,1,0
+wazuh-ruleset,build,4.X - SCA on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - SCA on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - SCA on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - Scan Build/scan-build-linux,1,0
+wazuh-ruleset,build,4.X - Scan Build/scan-build-macos-agent,1,0
+wazuh-ruleset,build,4.X - Scan Build/scan-build-ubuntu-mingw-windows,1,0
+wazuh-ruleset,build,4.X - Syscollector on Linux - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Syscollector on Windows - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Syscollector on Windows - Integration tests - Tier 0 and 1/run-test,1,0
+wazuh-ruleset,build,4.X - Syscollector test on Ubuntu/build,1,0
+wazuh-ruleset,build,4.X - Syscollector test on Windows/build,1,0
+wazuh-ruleset,build,4.X - Syscollector test on Windows/run-on-windows,1,0
+wazuh-ruleset,build,4.X - Syscollector test on macOS/build,1,0
+wazuh-ruleset,build,4.X - Testing DLL search order to prevent hijack/build,1,0
+wazuh-ruleset,build,4.X - Testing DLL search order to prevent hijack/check_dll_on_windows,1,0
+wazuh-ruleset,build,4.X - VD Scanner tools Delivery/VD Scanner Tools Delivery,1,0
+wazuh-ruleset,build,4.X - Vulnerability Scanner - Component tests/style-and-documentation,1,0
+wazuh-ruleset,build,4.X - Vulnerability Scanner - Component tests/vulnerability-scanner-modules,1,0
+wazuh-ruleset,build,4.X - Vulnerability Scanner - Component tests/vulnerability-scanner-modules-asan,1,0
+wazuh-ruleset,build,4.X - Vulnerability Scanner - Component tests/vulnerability-scanner-modules-qa,1,0
+wazuh-ruleset,build,4.X - Wazuh - Legacy Unit tests/Unit-Tests,1,0
+wazuh-ruleset,build,4.X - Wazuh Keystore - Component tests/wazuh-keystore-qa,1,0
+wazuh-ruleset,build,4.X - Wazuh_db - Integration tests - Tier 0 and 1/build,1,0
+wazuh-ruleset,build,4.X - Windows binaries' details/build,1,0
+wazuh-ruleset,build,4.X - Windows binaries' details/check_binaries_details,1,0
+wazuh-ruleset,build,4.X - Windows upgrade test/build,1,0
+wazuh-ruleset,build,4.X - Windows upgrade test/check_upgrade_result,1,0
+wazuh-ruleset,build,4.X - macOS - Unit tests/build-sequoia,1,0
+wazuh-ruleset,build,4.X - macOS compilation test/build-sequoia,1,0
+wazuh-ruleset,process,4.X - Check changelog/verify-changelog,2,0
+wazuh-ruleset,security,4.X - Python static code analysis on PR/bandit-scan,1,0

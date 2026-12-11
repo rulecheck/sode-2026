@@ -1,0 +1,4 @@
+vendor,repos_pooled,excluded_aggregator,cross_repo_dup_classes,cross_repo_dup_rules,cross_repo_subsumption_edges,status,error,rules_total,rules_modelled,unsatisfiable,duplicate_rules,duplicate_classes,subsumed_rules,subsumed_redundant,subsumed_escalation,union_covered,overlapping,unique_rules,opaque_rules,elapsed_sec
+microsoft,22,,0,0,120,ok,,8103,3525,0,558,0,291,246,45,0,796,1880,1900,24.11
+sigma,11,,0,0,4622,ok,,12343,12260,15,2165,0,4116,3546,570,31,4936,997,350,200.23
+yara,11,mikesxrs-open-source-yara,0,0,0,error,timeout after 300s,0,0,0,0,0,0,0,0,0,0,0,0,300.12

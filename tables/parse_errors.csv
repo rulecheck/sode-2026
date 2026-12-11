@@ -1,0 +1,18 @@
+repo,kind,error_class,files,live_purpose_files,files_in_scope
+0xanalyst-defenderatpqueries,not_a_rule,not a rule,1,1,186
+alexverboon-hunting-queries,not_a_rule,not a rule,2,2,221
+azure-security-copilot,parse_error,duplicate key,1,1,96
+azure-security-copilot,parse_error,invalid YAML,1,1,96
+azure-sentinel,not_a_rule,not a rule,521,521,5735
+benscha-kqladvancedhunting,not_a_rule,not a rule,2,2,190
+bert-janp-hunting-queries,not_a_rule,not a rule,2,2,437
+dalonso-security-repo,parse_error,invalid YAML,44,44,1337
+joesecurity-sigma-rules,parse_error,invalid YAML,4,4,119
+joesecurity-sigma-rules,parse_error,undefined anchor / alias,3,3,119
+mdecrevoisier-sigma,parse_error,duplicate key,19,19,353
+mdecrevoisier-sigma,parse_error,invalid YAML,2,2,353
+mikesxrs-open-source-yara,not_a_rule,not a rule,24,24,1977
+mikesxrs-open-source-yara,parse_error,unbalanced / truncated,4,4,1977
+neo23x0-signature-base,not_a_rule,not a rule,4,4,755
+pan-unit42-iocs,not_a_rule,not a rule,1,1,82
+sergio-albea-kql-queries,not_a_rule,not a rule,1,1,118

@@ -1,0 +1,11 @@
+content_type,maturity_stage,operational_tier,live_rules,repos
+alerting,unspecified,alerting_unspecified,26972,20
+alerting,experimental,alerting_experimental,9749,9
+alerting,stable,alerting_stable,7036,9
+hunting,unspecified,hunting,6198,21
+hunting,experimental,hunting,139,1
+building-block,stable,building_block,131,1
+compliance,unspecified,other_live,119,1
+hunting,stable,hunting,9,2
+compliance,experimental,other_live,2,1
+compliance,stable,other_live,1,1

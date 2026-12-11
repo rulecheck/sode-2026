@@ -1,0 +1,5 @@
+repo,macros_start,macros_end,macro_events,added,modified,removed,commits
+falcosecurity-rules,499,526,35,28,6,1,14
+rabbitstack-fibratus,63,71,35,13,17,5,13
+splunk-security-content,224,270,531,280,17,234,27
+wazuh-ruleset,28,28,0,0,0,0,0

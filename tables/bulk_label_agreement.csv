@@ -1,0 +1,6 @@
+review_group,model,prompt_version,reviewed,category_agree,mechanical_agree,alters_agree,all_agree,flagged_now,human_checked,human_changed
+epss,gemini/gemini-3.5-flash-lite,2bf150aaa3ad,2,2,2,2,2,0,2,0
+flagged,gemini/gemini-3.5-flash-lite,2bf150aaa3ad,27,27,25,25,23,9,27,0
+holdout,gemini/gemini-3.5-flash-lite,2bf150aaa3ad,29,28,28,28,26,1,29,0
+human_sample,gemini/gemini-3.5-flash-lite,2bf150aaa3ad,2,2,2,2,2,1,2,0
+sample,gemini/gemini-3.5-flash-lite,2bf150aaa3ad,42,42,39,41,38,1,42,0
