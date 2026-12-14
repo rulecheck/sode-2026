@@ -2,9 +2,9 @@
   "profile": "data-package",
   "name": "rulecheck-sode-2026",
   "title": "RuleCheck State of Detection Engineering 2026 Dataset",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "license": "CC BY 4.0",
-  "created": "2026-12-11T07:19:13Z",
+  "created": "2026-12-14T21:55:16Z",
   "resources": [
     {
       "name": "numbers",
@@ -186,14 +186,35 @@
       "path": "tables/corpus_duplication_by_repo.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Intra-repository formal semantic equivalence, subsumption, and unsatisfiability per vendor and repository."
+      "description": "Within-repository S0001 classifications by format. Each modeled unit receives at most one classification. Contained units are split into redundant, higher severity and event-level containment without a demonstrated severity increase or proven alert containment."
+    },
+    {
+      "name": "corpus_duplication_comparison",
+      "path": "tables/corpus_duplication_comparison.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Separate and pooled S0001 classifications of the same modeled units in 10 Sigma and 22 Microsoft KQL repositories, including inactive sources. Both analyses exclude magicsword-io/LOLDrivers."
     },
     {
       "name": "corpus_duplication_cross_repo",
       "path": "tables/corpus_duplication_cross_repo.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Cross-repository pooled semantic equivalence and subsumption edges within each supported vendor ecosystem."
+      "description": "Pooled S0001 classifications by format, including inactive repositories. Cross-repository duplicate counts include all members of groups spanning repositories. Each containment link connects one narrower unit to one broader unit. Use corpus_overlap_cross_repo_complete for partial-overlap pairs."
+    },
+    {
+      "name": "corpus_overlap_by_repo_pair",
+      "path": "tables/corpus_overlap_by_repo_pair.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Significant partial-overlap pairs by pair of repositories in each pooled analysis. Each unordered pair of query blocks contributes once."
+    },
+    {
+      "name": "corpus_overlap_cross_repo_complete",
+      "path": "tables/corpus_overlap_cross_repo_complete.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Significant partial-overlap pairs within and across repositories in the pooled Sigma, Microsoft KQL and Sublime analyses. Counts include both members of each qualifying pair when counting distinct units involved. A unit can participate in more than one pair."
     },
     {
       "name": "cve_first_association",
@@ -298,7 +319,7 @@
       "path": "tables/license_catalogue.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Reviewed license catalogue detailing commercial, redistribution, share-alike, and hosted-service terms."
+      "description": "Reviewed license catalog detailing commercial, redistribution, share-alike, and hosted-service terms."
     },
     {
       "name": "license_evidence",
@@ -392,6 +413,13 @@
       "description": "ATT&CK check failures (R0300, R0301, R0302) at window end across ATT&CK v18.1, v19.2, and v20.1 on matched active repositories."
     },
     {
+      "name": "quality_by_archetype",
+      "path": "tables/quality_by_archetype.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Cross-vendor static check outcomes stratified by RuleCheck native archetype and maturity classifications (active 2026 repositories)."
+    },
+    {
       "name": "quality_by_cohort",
       "path": "tables/quality_by_cohort.csv",
       "format": "csv",
@@ -403,7 +431,7 @@
       "path": "tables/quality_by_rule_type.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Static check outcomes stratified by operational rule tier and vendor adapter (active 2026 repositories)."
+      "description": "Static check outcomes and ScoringVersion 4 grades stratified by operational rule tier and vendor adapter (active 2026 repositories)."
     },
     {
       "name": "quality_checks",
@@ -425,6 +453,13 @@
       "format": "csv",
       "mediatype": "text/csv",
       "description": "Per failing live scored unit: failing checks, low graded checks, mean score, and counterfactual pass flags."
+    },
+    {
+      "name": "quality_grades",
+      "path": "tables/quality_grades.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "ScoringVersion 4 canonical four-grade rule counts (clean, advisory, defect, critical) and mean evaluable score per repository and snapshot."
     },
     {
       "name": "quality_q0200_fields",
@@ -494,7 +529,7 @@
       "path": "tables/repo_cohorts.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "Every tracked repository: content cohort, maintainer model, and organisation."
+      "description": "Every tracked repository: content cohort, maintainer model, and organization."
     },
     {
       "name": "rule_age",
@@ -669,7 +704,7 @@
       "path": "manifests/licenses.yaml",
       "format": "yaml",
       "mediatype": "application/yaml",
-      "description": "Curated license catalogue defining family, permissions, and obligations for identified licenses."
+      "description": "Curated license catalog defining family, permissions, and obligations for identified licenses."
     },
     {
       "name": "manifest_self-domains",

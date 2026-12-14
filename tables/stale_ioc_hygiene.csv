@@ -35,8 +35,8 @@ russianpanda95-yara-rules,yara,119,1,1,1,0.0084
 agent-threat-rules,atr,844,58,0,0,0.0
 dalonso-security-repo,kql,1293,177,0,0,0.0
 emilianomema7-td-th-kql,kql,36,4,0,0,0.0
-magicsword-loldrivers,yara,6637,6637,0,0,0.0
 magicsword-loldrivers,sigma,6,4,0,0,0.0
+magicsword-loldrivers,yara,6637,6637,0,0,0.0
 magicsword-lolrmm,kql,1,1,0,0,0.0
 magicsword-lolrmm,sigma,703,226,0,0,0.0
 rabbitstack-fibratus,fibratus,138,1,0,0,0.0

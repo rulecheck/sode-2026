@@ -1,0 +1,5 @@
+vendor,analysis,repos,active_repos,rules_modelled,duplicate_rules,duplicate_classes,subsumed_rules,union_covered,overlapping,unsatisfiable,unique_rules,undecided_pairs,unclassified
+sigma,separate,10,4,12254,188,90,732,18,7950,15,3350,1479,1
+sigma,pooled,10,4,12254,2167,1058,4114,31,4499,15,1428,4081,0
+microsoft,separate,22,18,4787,986,457,363,2,643,0,2793,14,0
+microsoft,pooled,22,18,4787,1030,472,874,1,663,0,2219,24,0

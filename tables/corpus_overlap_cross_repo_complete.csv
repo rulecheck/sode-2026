@@ -1,0 +1,4 @@
+vendor,significant_overlap_pairs_total,significant_overlap_pairs_intra_repo,significant_overlap_pairs_cross_repo,cross_repo_pairs_top3_observed,observed_share_of_complete,rules_with_cross_repo_overlap,repo_pairs_with_overlap
+sigma,103659,71019,32640,5814,0.1781,6769,26
+microsoft,1809,891,918,430,0.4684,462,105
+sublime,12266,12230,36,21,0.5833,40,1

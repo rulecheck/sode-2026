@@ -570,7 +570,7 @@ agent-threat-rules,ⅼocalhost,placeholder,1,1
 agent-threat-rules,内部服务器,placeholder,1,1
 alexverboon-hunting-queries,learn.microsoft.com,vendor-docs,214,122
 alexverboon-hunting-queries,techcommunity.microsoft.com,vendor-docs,32,27
-alexverboon-hunting-queries,github.com,code,14,4
+alexverboon-hunting-queries,github.com,rule-repo,14,4
 alexverboon-hunting-queries,atlas.mitre.org,framework,11,11
 alexverboon-hunting-queries,raw.githubusercontent.com,code,9,9
 alexverboon-hunting-queries,microsoft.com,research,8,8
@@ -1148,7 +1148,7 @@ bartblaze-yara-rules,unit42.paloaltonetworks.com,research,1,1
 bartblaze-yara-rules,unprotect.it,technique-catalog,1,1
 bartblaze-yara-rules,welivesecurity.com,research,1,1
 benscha-kqladvancedhunting,linkedin.com,social,11,10
-benscha-kqladvancedhunting,github.com,rule-repo,8,6
+benscha-kqladvancedhunting,github.com,code,8,6
 benscha-kqladvancedhunting,thehackernews.com,news,6,5
 benscha-kqladvancedhunting,hackingarticles.in,web-other,4,4
 benscha-kqladvancedhunting,securelist.com,research,4,2
@@ -1186,7 +1186,7 @@ benscha-kqladvancedhunting,yellowhat.live,web-other,1,1
 benscha-kqladvancedhunting,zerosalarium.com,web-other,1,1
 bert-janp-hunting-queries,learn.microsoft.com,vendor-docs,130,123
 bert-janp-hunting-queries,github.com,code,31,20
-bert-janp-hunting-queries,cisa.gov,government-advisory,14,13
+bert-janp-hunting-queries,cisa.gov,vulnerability,14,13
 bert-janp-hunting-queries,kqlquery.com,research,11,11
 bert-janp-hunting-queries,redcanary.com,research,11,11
 bert-janp-hunting-queries,microsoft.com,research,9,9

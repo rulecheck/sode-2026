@@ -1,4 +1,5 @@
-vendor,repos_pooled,excluded_aggregator,cross_repo_dup_classes,cross_repo_dup_rules,cross_repo_subsumption_edges,status,error,rules_total,rules_modelled,unsatisfiable,duplicate_rules,duplicate_classes,subsumed_rules,subsumed_redundant,subsumed_escalation,union_covered,overlapping,unique_rules,opaque_rules,elapsed_sec
-microsoft,22,,0,0,120,ok,,8103,3525,0,558,0,291,246,45,0,796,1880,1900,24.11
-sigma,11,,0,0,4622,ok,,12343,12260,15,2165,0,4116,3546,570,31,4936,997,350,200.23
-yara,11,mikesxrs-open-source-yara,0,0,0,error,timeout after 300s,0,0,0,0,0,0,0,0,0,0,0,0,300.12
+vendor,repos_pooled,excluded_aggregator,cross_repo_dup_classes,cross_repo_dup_rules,cross_repo_subsumption_edges,cross_repo_overlap_pairs_top3_observed,overlap_findings_truncated,overlap_peer_slots_hidden,status,error,rules_total,rules_modelled,unsatisfiable,duplicate_rules,duplicate_classes,subsumed_rules,subsumed_redundant,subsumed_nonblocking,subsumed_severity_raised,subsumed_alert_unproven,union_covered,overlapping,raw_overlap_pairs,cross_field_overlaps,undecided_pairs,unique_rules,opaque_rules,partial,elapsed_sec
+microsoft,22,,28,76,1133,430,224,1427,ok,,10867,4787,0,1030,472,874,628,246,143,103,1,663,7827,30006,24,2219,2516,false,103.31
+sigma,11,,1006,2062,4623,5814,3271,152391,ok,,12294,12260,15,2167,1058,4117,3771,346,346,0,31,4502,1550411,6667981,4136,1428,350,false,282.87
+sublime,2,,0,0,0,21,600,22324,ok,,1567,1567,9,4,2,3,1,2,2,0,0,780,199453,78505,1,771,1482,false,46.07
+yara,11,mikesxrs-open-source-yara,0,0,0,0,0,0,error,timeout after 600s,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,false,600.12

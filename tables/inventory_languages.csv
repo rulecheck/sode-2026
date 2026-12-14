@@ -54,8 +54,8 @@ learningkijo-kql,kql,73,73,73
 magicsword-loldrivers,yara,6637,5,6637
 magicsword-loldrivers,sigma,6,6,6
 magicsword-lolrmm,sigma,703,703,703
-magicsword-lolrmm,kql,1,1,0
 magicsword-lolrmm,spl,1,1,1
+magicsword-lolrmm,kql,1,1,0
 mdecrevoisier-sigma,sigma,310,310,310
 mdecrevoisier-sigma,sigma-correlation,36,36,36
 mikesxrs-open-source-yara,yara,36458,1949,36449
