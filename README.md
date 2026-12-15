@@ -1,6 +1,8 @@
 # State of Detection Engineering 2026: Open Dataset
 
-The open dataset backing RuleCheck's **State of Detection Engineering 2026** report: an empirical study of 41 content-active public detection and hunting repositories (61 detection and hunting repositories tracked across a 71-repository superset) over **2026-01-01 00:00 UTC (inclusive)** to **2026-12-01 00:00 UTC (exclusive)**.
+The open dataset backing RuleCheck's [**State of Detection Engineering 2026**](https://rulecheck.io/state-of-detection-engineering-2026?utm_source=github&utm_medium=referral&utm_campaign=sode-2026&utm_content=dataset-readme) report: an empirical study of 41 content-active public detection and hunting repositories (61 detection and hunting repositories tracked across a 71-repository superset) over **2026-01-01 00:00 UTC (inclusive)** to **2026-12-01 00:00 UTC (exclusive)**.
+
+Read the full report: [State of Detection Engineering 2026](https://rulecheck.io/state-of-detection-engineering-2026?utm_source=github&utm_medium=referral&utm_campaign=sode-2026&utm_content=dataset-readme)
 
 Version 1.1.0 · Data license [CC BY 4.0](LICENSE) · Full methodology: [METHOD.md](METHOD.md)
 
